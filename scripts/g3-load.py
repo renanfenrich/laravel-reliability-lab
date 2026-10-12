@@ -19,6 +19,15 @@ def pods():
 def notification_depth():
  command="REDISCLI_AUTH=\"$REDIS_PASSWORD\" redis-cli --raw EVAL 'return cjson.encode({ready=redis.call(\"LLEN\",KEYS[1]),reserved=redis.call(\"ZCARD\",KEYS[2]),delayed=redis.call(\"ZCARD\",KEYS[3])})' 3 queues:reports queues:reports:reserved queues:reports:delayed"
  return json.loads(kube('exec','deployment/redis','--','sh','-c',command))
+def telemetry_summary(history,begin,finish):
+ up=history['exporter_up']; timestamps=history['exporter_scrape_timestamp']
+ values=[(t,float(v)) for series in up for t,v in series['values'] if begin<=t<=finish]
+ stamps=[(t,float(v)) for series in timestamps for t,v in series['values'] if begin<=t<=finish]
+ unique=sorted(set(v for t,v in stamps)); expected=int((finish-begin)//5)+1
+ return {'start_epoch':begin,'end_epoch':finish,'expected_evaluation_points_approximately':expected,'observed_evaluation_points':len(values),
+         'down_evaluation_points':sum(v==0 for t,v in values),'max_observed_scrape_age_seconds':max((t-v for t,v in stamps),default=None),
+         'max_observed_scrape_gap_seconds':max((b-a for a,b in zip(unique,unique[1:])),default=None),
+         'notes':'Five-second query-range evaluations; not independent raw scrapes. timestamp(up) detects stale last scrapes. Alignment can differ by one evaluation; empty series remain missing. ALERTS absent with healthy up means no active alert, not unknown converted to zero.'}
 def main(mode,goal='g3'):
  assert goal in ['g3','g4','g5']
  assert mode in ['baseline','comparison']
@@ -68,17 +77,8 @@ def main(mode,goal='g3'):
     for name in ['notifications','transport_failures']:expressions.pop(name)
    result['resource_history']={name:g2.promquery(prom,expr,start,end,step=5 if goal=='g5' and name.startswith(('exporter','report_','telemetry')) else 15) for name,expr in expressions.items()}
    if goal=='g5':
-    def telemetry_summary(begin,finish):
-     up=result['resource_history']['exporter_up']; timestamps=result['resource_history']['exporter_scrape_timestamp']
-     values=[(t,float(v)) for series in up for t,v in series['values'] if begin<=t<=finish]
-     stamps=[(t,float(v)) for series in timestamps for t,v in series['values'] if begin<=t<=finish]
-     unique=sorted(set(v for t,v in stamps)); expected=int((finish-begin)//5)+1
-     return {'start_epoch':begin,'end_epoch':finish,'expected_evaluation_points_approximately':expected,'observed_evaluation_points':len(values),
-             'down_evaluation_points':sum(v==0 for t,v in values),'max_observed_scrape_age_seconds':max((t-v for t,v in stamps),default=None),
-             'max_observed_scrape_gap_seconds':max((b-a for a,b in zip(unique,unique[1:])),default=None),
-             'notes':'Five-second query-range evaluations; not independent raw scrapes. timestamp(up) detects stale last scrapes. Alignment can differ by one evaluation; empty series remain missing. ALERTS absent with healthy up means no active alert, not unknown converted to zero.'}
-    result['telemetry_summary']={'all':telemetry_summary(start,end),'steps':[telemetry_summary(s['start_epoch'],s['end_epoch']) for s in result['steps']]}
-    if 'confirmation' in result:result['telemetry_summary']['confirmation']=telemetry_summary(result['confirmation']['start_epoch'],result['confirmation']['end_epoch'])
+    result['telemetry_summary']={'all':telemetry_summary(result['resource_history'],start,end),'steps':[telemetry_summary(result['resource_history'],s['start_epoch'],s['end_epoch']) for s in result['steps']]}
+    if 'confirmation' in result:result['telemetry_summary']['confirmation']=telemetry_summary(result['resource_history'],result['confirmation']['start_epoch'],result['confirmation']['end_epoch'])
    result['missing_resource_history']=[name for name,values in result['resource_history'].items() if not values]
    result['pods_after']=pods();result['end']=utc();write('result.json',result)
    if goal in ['g4','g5']:

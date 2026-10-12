@@ -21,6 +21,12 @@ class MetricsTest extends TestCase {
         }
         return $values;
     }
+    public function test_failed_report_query_returns_failed_scrape_without_a_fresh_heartbeat(): void {
+        DB::connection()->beforeExecuting(function($sql) {
+            if(str_starts_with($sql,'WITH snapshot AS')) throw new \RuntimeException('synthetic report snapshot unavailable');
+        });
+        $this->get('/api/metrics')->assertStatus(500)->assertDontSee('lab_telemetry_heartbeat_seconds')->assertDontSee('lab_reports{');
+    }
     public function test_empty_snapshot_exports_zero_populations_with_one_report_query(): void {
         $queries=[]; DB::listen(function($q) use (&$queries) { if(preg_match('/\breports\b/',$q->sql) && !str_contains($q->sql,'pg_stat_activity')) $queries[]=$q->sql; });
         $values=$this->values();

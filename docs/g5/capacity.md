@@ -1,0 +1,17 @@
+# G5 load and telemetry report — lower confirmation pending
+
+Experiment source 7756bebb05d5be76a1ad89d74c6835df91fbea35; application source 2294e28. Dataset/configuration, host resources and pod snapshots are preserved in evidence/g5/comparison-20261012T004243Z/. Same scheduled-arrival generator, 256 threads, 15-second client timeout, simulator defaults and resource limits as G4; no concurrent generator or builds. Shared host, background diagnostic/observability activity, data growth and cache state limit attribution.
+
+| Stage | Accepted | Client errors | HTTP p99 | Within 500 ms | Completed on time |
+|---|---:|---:|---:|---:|---:|
+| 10 requests/s × 180 seconds | 1,800 | 0.000% | 54.40 ms | 100.000% | 1,800/1,800 |
+| 30 requests/s × 180 seconds | 5,400 | 0.000% | 57.32 ms | 100.000% | 5,400/5,400 |
+| 60 requests/s × 180 seconds | 10,800 | 0.000% | 437.07 ms | 99.685% | 10,800/10,800 |
+
+All three short stages passed the provisional load criteria without generator limitation. At 60 requests/s 34 responses exceeded 500 ms; 99.685% met the threshold. Both API replicas served requests. Passing short stages do not establish sustained capacity. The ten-minute 60 requests/s confirmation ran from 00:54:49Z to 01:04:49Z (deadline observation ended 01:05:49Z) after business and ready/reserved/delayed drain. It failed processing timeliness: 15,579/36,000 on time (43.275%), 20,421 misses and 5,662 unfinished at deadline observation. All later completed while retaining those misses; drained processing p99 was 191.58 seconds. API acceptance remained at 59.997 requests/s with zero client errors, p99 463.03 ms and 99.328% within 500 ms, no generator limitation. Thirty requests/s sustained confirmation is pending after full drain. No precise ceiling, production experience or monthly SLO is claimed.
+
+The before/after whole-second CLI profile on 162,643 reports matched all 63 report-derived series, with report queries 63 to one and median render time 0.974 to 0.055 seconds. This isolates redundant query work, not all overload causes. Microsecond parameters correct the formerly truncated boundary; raw differences are retained separately. PostgreSQL still shares metric writers, reconciliation and application reads, and the new aggregate still scans growing historical data.
+
+Across the first comparison, 278 five-second evaluations all had exporter up=1; observed scrape timestamps advanced every five seconds, maximum scrape age 1.561 seconds. No active TelemetryUnavailable series was observed. Maximum scrape duration was 0.643 seconds, report aggregate query 0.564 seconds. This is finite measured interval coverage, not independent raw-scrape counting, proof of every HTTP event or monthly compliance. G4 missing intervals remain preserved.
+
+A direct atomic Redis point at 01:00:43Z found 4,163 ready/two reserved/zero delayed. That is a point, not an exhaustive maximum. Sampled PostgreSQL CPU reached 1.256 cores under its unchanged two-core limit; WAL flush/write waits were frequent, transaction age sampled at most 0.129 seconds, no diagnostic query failures. API CPU peaks 0.815/0.788 cores and worker peaks 0.211/0.210 cores. Processing backlog/commit waits suggest a remaining worker/SQL critical-path throughput limit, but sparse wait samples do not isolate a single root cause. Increasing CPU or workers is not automatically justified by these observations and was not performed.

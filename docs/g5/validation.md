@@ -1,0 +1,9 @@
+# G5 validation — in progress
+
+G4 PR #4 is merged after both exact-head hosted runs succeeded. G5 is authorized locally only, with no hosted CI/publication claim. App source 2294e28, experiment harness 7756beb; pinned versions/resources unchanged.
+
+Passed so far: baseline/whole-second profile on 162,643 reports (all 63 report-derived series equal, 63 to one report queries, ten-run median 0.974 to 0.055 seconds); 22 application tests/265 assertions; 13 deterministic rule fixtures; native independent probe contract; Terraform/deterministic manifests; 63 strict schema objects/no skips and server dry-run; current Kubernetes idempotent journey and nine targets/66 provisioned dashboard queries with correlated worker logs. Current stack deployment preserved persistent stores. Preload output and raw profiles are in evidence/g5.
+
+Initial boundary fixture failed (22 tests/263 assertions): corrected its expectation for simultaneous upper/lower-edge movement; retained tests-initial-failure.log. The fixed-microsecond profile equality check also failed, exposing old query-builder fractional timestamp truncation (17 load rows at the 1h lower edge). Both raw profiles/difference remain. Whole-second comparison isolates scan efficiency, and precise boundary tests validate the intended correction. No failures are suppressed.
+
+Pending: additional failed-scrape contract test added after preload checks, final application verification, completion of comparable load/ten-minute confirmation, telemetry continuity and resource analysis, final current-source dashboards/log checks and Compose development smoke. The running load has no established final outcome. Do not cite nonempty history as continuous collection. G5 hosted CI, actual 30-day attainment, independent-host generation, index/retention/resource/scheduler redesign, tracing, disaster recovery and release remain unexecuted.
