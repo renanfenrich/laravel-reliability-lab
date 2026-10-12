@@ -236,3 +236,9 @@ The owner approved G4 and requested merge and continuation. Publish the complete
 ## G4 merged; G5 defined and executing
 
 PR #4 merged 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, source 806cf97d171900650b9b1d183a6a9052c5593dfd. Hosted validate runs 38188507212 and 38188504146 both passed for that head; GitGuardian succeeded. No release/tag. G5 is authorized locally, plan docs/goals/G5.md, branch feat/g5-telemetry-sql-efficiency. Start with measured report-query counts/timing and exact cohort semantics. G5 checks are pending; no publication is authorized.
+
+## G5 phase A measured; phase B correction under test
+
+Baseline evidence/g5/profile-before.json: 162,643 reports, ten CLI renders, 66 SQL statements including 63 report count queries per render; duration 0.737–2.303 seconds under ordinary background collection. Replacing redundant report scans with one grouped conditional aggregate and one microsecond snapshot. First boundary fixture failed (22 tests/263 assertions) because its expectation ignored simultaneous lower-edge expiration; actual count five is correct. Retained tests-initial-failure.log and corrected the fixture. No pass is claimed until the rerun finishes.
+
+G5 corrected application suite passed 22 tests/265 assertions (evidence/g5/tests.log). New gauges expose uncached report snapshot timestamp and query duration, with two infrastructure dashboard panels; existing missing-telemetry rules/windows are unchanged. Current implementation rollout/profile/experiments remain pending.

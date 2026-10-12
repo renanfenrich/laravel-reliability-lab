@@ -1789,6 +1789,76 @@
           "displayMode": "list"
         }
       }
+    },
+    {
+      "id": 53,
+      "title": "Report SQL query and exporter scrape duration",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "prometheus",
+        "type": "prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 196,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "lab_report_query_seconds",
+          "legendFormat": "report SQL"
+        },
+        {
+          "refId": "B",
+          "expr": "scrape_duration_seconds{job=\"lab-exporter\"}",
+          "legendFormat": "scrape"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        }
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list"
+        }
+      },
+      "description": "Point-in-time durations; failed scrapes may omit the application query gauge. Inspect exporter up as well."
+    },
+    {
+      "id": 54,
+      "title": "Report snapshot age",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "prometheus",
+        "type": "prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 196,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "time() - lab_report_snapshot_seconds"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        }
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list"
+        }
+      },
+      "description": "Age of the uncached report snapshot captured before its SQL query. Missing telemetry remains missing; inspect exporter up and TelemetryUnavailable."
     }
   ]
 }

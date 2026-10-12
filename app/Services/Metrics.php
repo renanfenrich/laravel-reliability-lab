@@ -49,19 +49,32 @@ class Metrics {
         $lines=[];
         foreach(['http','external','processing'] as $h) $lines[]='# TYPE lab_'.$h.'_seconds histogram';
         foreach($defaults as $series=>$value) $lines[]=$series.' '.$value;
-        foreach (['normal','load','fault'] as $traffic) {
-            foreach (['pending','processing','completed','failed'] as $state) {
-                $lines[]='lab_reports{traffic="'.$traffic.'",state="'.$state.'"} '.DB::table('reports')->where(compact('traffic','state'))->count();
-            }
-            $lines[]='lab_overdue_reports{traffic="'.$traffic.'"} '.DB::table('reports')->where('traffic',$traffic)->whereIn('state',['pending','processing'])->where('deadline_at','<=',now())->count();
+        // One report snapshot: preserve deadline boundaries without repeated table scans.
+        $asOf=now(); $windows=['5m'=>300,'30m'=>1800,'1h'=>3600,'2h'=>7200,'6h'=>21600,'1d'=>86400,'3d'=>259200,'30d'=>2592000];
+        $columns=[];
+        foreach(['pending','processing','completed','failed'] as $state) $columns[]="count(*) FILTER (WHERE state='{$state}') AS {$state}";
+        $columns[]="count(*) FILTER (WHERE state IN ('pending','processing') AND deadline_at<=as_of) AS overdue";
+        foreach($windows as $window=>$seconds) {
+            $eligible="deadline_at<=as_of AND deadline_at>as_of-INTERVAL '{$seconds} seconds'";
+            $columns[]="count(*) FILTER (WHERE {$eligible}) AS total_{$window}";
+            $columns[]="count(*) FILTER (WHERE {$eligible} AND completed_at<=deadline_at) AS met_{$window}";
         }
-        foreach(['5m'=>300,'30m'=>1800,'1h'=>3600,'2h'=>7200,'6h'=>21600,'1d'=>86400,'3d'=>259200,'30d'=>2592000] as $window=>$seconds) {
-            foreach(['normal','load','fault'] as $traffic) {
-                $q=DB::table('reports')->where('traffic',$traffic)->where('deadline_at','<=',now())->where('deadline_at','>',now()->subSeconds($seconds));
-                $lines[]='lab_processing_cohort_total{traffic="'.$traffic.'",window="'.$window.'"} '.(clone $q)->count();
-                $lines[]='lab_processing_cohort_met{traffic="'.$traffic.'",window="'.$window.'"} '.(clone $q)->whereNotNull('completed_at')->whereColumn('completed_at','<=','deadline_at')->count();
-            }
+        $queryStart=microtime(true);
+        $rows=DB::select('WITH snapshot AS (SELECT CAST(? AS timestamp with time zone) AS as_of) SELECT traffic,'.implode(',',$columns).' FROM reports CROSS JOIN snapshot GROUP BY traffic',[$asOf->format('Y-m-d H:i:s.uP')]);
+        $querySeconds=microtime(true)-$queryStart;
+        $byTraffic=[]; foreach($rows as $row) $byTraffic[$row->traffic]=(array)$row;
+        foreach(['normal','load','fault'] as $traffic) {
+            $counts=$byTraffic[$traffic]??[];
+            foreach(['pending','processing','completed','failed'] as $state) $lines[]='lab_reports{traffic="'.$traffic.'",state="'.$state.'"} '.($counts[$state]??0);
+            $lines[]='lab_overdue_reports{traffic="'.$traffic.'"} '.($counts['overdue']??0);
         }
+        foreach($windows as $window=>$seconds) foreach(['normal','load','fault'] as $traffic) {
+            $counts=$byTraffic[$traffic]??[];
+            $lines[]='lab_processing_cohort_total{traffic="'.$traffic.'",window="'.$window.'"} '.($counts['total_'.$window]??0);
+            $lines[]='lab_processing_cohort_met{traffic="'.$traffic.'",window="'.$window.'"} '.($counts['met_'.$window]??0);
+        }
+        $lines[]='lab_report_snapshot_seconds '.$asOf->format('U.u');
+        $lines[]='lab_report_query_seconds '.$querySeconds;
         // Native cumulative DB statistics; one authoritative exporter, no raw SQL labels.
         $stats=DB::selectOne('SELECT xact_commit,xact_rollback,blks_read,blks_hit,deadlocks FROM pg_stat_database WHERE datname=current_database()');
         foreach ((array)$stats as $kind=>$value) $lines[]='lab_postgres_stat_total{kind="'.$kind.'"} '.$value;
