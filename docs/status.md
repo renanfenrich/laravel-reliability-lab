@@ -232,3 +232,7 @@ Current dedicated stack, updated Compose development services, tunnel/Grafana/ho
 ## G4 publication authorized; G5 requested
 
 The owner approved G4 and requested merge and continuation. Publish the completed G4 branch and squash-merge only after its exact-head hosted CI passes. No release/tag is requested. Next define and execute G5 locally to investigate and reduce exporter SQL pressure while preserving truthful missing-telemetry and deadline measurement. Earlier local-only G4 publication restrictions are superseded by this explicit request. No G5 publication is authorized.
+
+## G4 merged; G5 defined and executing
+
+PR #4 merged 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, source 806cf97d171900650b9b1d183a6a9052c5593dfd. Hosted validate runs 38188507212 and 38188504146 both passed for that head; GitGuardian succeeded. No release/tag. G5 is authorized locally, plan docs/goals/G5.md, branch feat/g5-telemetry-sql-efficiency. Start with measured report-query counts/timing and exact cohort semantics. G5 checks are pending; no publication is authorized.
