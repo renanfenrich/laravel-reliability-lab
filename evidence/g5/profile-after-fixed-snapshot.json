@@ -1,0 +1,148 @@
+{
+    "utc": "2026-10-12T00:41:16+00:00",
+    "snapshot": "2026-10-12T00:39:31.542650Z",
+    "source_sha": "2294e28",
+    "reports": 162643,
+    "runs": [
+        {
+            "duration_seconds": 0.038246870040893555,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 34.69,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.03200101852416992,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 31.44,
+            "output_bytes": 21567
+        },
+        {
+            "duration_seconds": 0.05882906913757324,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 58.230000000000004,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.034188032150268555,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 33.63,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.05996394157409668,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 59.470000000000006,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.038263797760009766,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 37.81999999999999,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.06193184852600098,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 61.480000000000004,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.0364990234375,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 36.010000000000005,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.06151413917541504,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 61.04,
+            "output_bytes": 21568
+        },
+        {
+            "duration_seconds": 0.03402590751647949,
+            "sql_count": 4,
+            "reports_sql_count": 1,
+            "sql_milliseconds": 33.61,
+            "output_bytes": 21568
+        }
+    ],
+    "report_metric_lines": [
+        "lab_overdue_reports{traffic=\"fault\"} 0",
+        "lab_overdue_reports{traffic=\"load\"} 0",
+        "lab_overdue_reports{traffic=\"normal\"} 0",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"1d\"} 47",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"1h\"} 2",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"2h\"} 45",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"30d\"} 55",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"30m\"} 0",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"3d\"} 55",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"5m\"} 0",
+        "lab_processing_cohort_met{traffic=\"fault\",window=\"6h\"} 47",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"1d\"} 136307",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"1h\"} 18600",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"2h\"} 28332",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"30d\"} 141389",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"30m\"} 0",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"3d\"} 141389",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"5m\"} 0",
+        "lab_processing_cohort_met{traffic=\"load\",window=\"6h\"} 133667",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"1d\"} 9",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"1h\"} 1",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"2h\"} 3",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"30d\"} 145",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"30m\"} 0",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"3d\"} 145",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"5m\"} 0",
+        "lab_processing_cohort_met{traffic=\"normal\",window=\"6h\"} 7",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"1d\"} 48",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"1h\"} 2",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"2h\"} 45",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"30d\"} 59",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"30m\"} 0",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"3d\"} 59",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"5m\"} 0",
+        "lab_processing_cohort_total{traffic=\"fault\",window=\"6h\"} 47",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"1d\"} 157357",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"1h\"} 25110",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"2h\"} 37194",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"30d\"} 162439",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"30m\"} 0",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"3d\"} 162439",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"5m\"} 0",
+        "lab_processing_cohort_total{traffic=\"load\",window=\"6h\"} 154717",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"1d\"} 9",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"1h\"} 1",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"2h\"} 3",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"30d\"} 145",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"30m\"} 0",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"3d\"} 145",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"5m\"} 0",
+        "lab_processing_cohort_total{traffic=\"normal\",window=\"6h\"} 7",
+        "lab_reports{traffic=\"fault\",state=\"completed\"} 55",
+        "lab_reports{traffic=\"fault\",state=\"failed\"} 4",
+        "lab_reports{traffic=\"fault\",state=\"pending\"} 0",
+        "lab_reports{traffic=\"fault\",state=\"processing\"} 0",
+        "lab_reports{traffic=\"load\",state=\"completed\"} 162439",
+        "lab_reports{traffic=\"load\",state=\"failed\"} 0",
+        "lab_reports{traffic=\"load\",state=\"pending\"} 0",
+        "lab_reports{traffic=\"load\",state=\"processing\"} 0",
+        "lab_reports{traffic=\"normal\",state=\"completed\"} 145",
+        "lab_reports{traffic=\"normal\",state=\"failed\"} 0",
+        "lab_reports{traffic=\"normal\",state=\"pending\"} 0",
+        "lab_reports{traffic=\"normal\",state=\"processing\"} 0"
+    ],
+    "report_query_plan": [
+        {
+            "QUERY PLAN": "[\n  {\n    \"Plan\": {\n      \"Node Type\": \"Aggregate\",\n      \"Strategy\": \"Sorted\",\n      \"Partial Mode\": \"Finalize\",\n      \"Parallel Aware\": false,\n      \"Async Capable\": false,\n      \"Startup Cost\": 25329.01,\n      \"Total Cost\": 25330.24,\n      \"Plan Rows\": 3,\n      \"Plan Width\": 173,\n      \"Actual Startup Time\": 65.361,\n      \"Actual Total Time\": 67.789,\n      \"Actual Rows\": 3.00,\n      \"Actual Loops\": 1,\n      \"Disabled\": false,\n      \"Group Key\": [\"reports.traffic\"],\n      \"Shared Hit Blocks\": 9407,\n      \"Shared Read Blocks\": 0,\n      \"Shared Dirtied Blocks\": 0,\n      \"Shared Written Blocks\": 0,\n      \"Local Hit Blocks\": 0,\n      \"Local Read Blocks\": 0,\n      \"Local Dirtied Blocks\": 0,\n      \"Local Written Blocks\": 0,\n      \"Temp Read Blocks\": 0,\n      \"Temp Written Blocks\": 0,\n      \"Plans\": [\n        {\n          \"Node Type\": \"Gather Merge\",\n          \"Parent Relationship\": \"Outer\",\n          \"Parallel Aware\": false,\n          \"Async Capable\": false,\n          \"Startup Cost\": 25329.01,\n          \"Total Cost\": 25329.83,\n          \"Plan Rows\": 7,\n          \"Plan Width\": 173,\n          \"Actual Startup Time\": 65.354,\n          \"Actual Total Time\": 67.780,\n          \"Actual Rows\": 9.00,\n          \"Actual Loops\": 1,\n          \"Disabled\": false,\n          \"Workers Planned\": 2,\n          \"Workers Launched\": 2,\n          \"Shared Hit Blocks\": 9407,\n          \"Shared Read Blocks\": 0,\n          \"Shared Dirtied Blocks\": 0,\n          \"Shared Written Blocks\": 0,\n          \"Local Hit Blocks\": 0,\n          \"Local Read Blocks\": 0,\n          \"Local Dirtied Blocks\": 0,\n          \"Local Written Blocks\": 0,\n          \"Temp Read Blocks\": 0,\n          \"Temp Written Blocks\": 0,\n          \"Plans\": [\n            {\n              \"Node Type\": \"Sort\",\n              \"Parent Relationship\": \"Outer\",\n              \"Parallel Aware\": false,\n              \"Async Capable\": false,\n              \"Startup Cost\": 24328.99,\n              \"Total Cost\": 24329.00,\n              \"Plan Rows\": 3,\n              \"Plan Width\": 173,\n              \"Actual Startup Time\": 63.380,\n              \"Actual Total Time\": 63.381,\n              \"Actual Rows\": 3.00,\n              \"Actual Loops\": 3,\n              \"Disabled\": false,\n              \"Sort Key\": [\"reports.traffic\"],\n              \"Sort Method\": \"quicksort\",\n              \"Sort Space Used\": 25,\n              \"Sort Space Type\": \"Memory\",\n              \"Shared Hit Blocks\": 9407,\n              \"Shared Read Blocks\": 0,\n              \"Shared Dirtied Blocks\": 0,\n              \"Shared Written Blocks\": 0,\n              \"Local Hit Blocks\": 0,\n              \"Local Read Blocks\": 0,\n              \"Local Dirtied Blocks\": 0,\n              \"Local Written Blocks\": 0,\n              \"Temp Read Blocks\": 0,\n              \"Temp Written Blocks\": 0,\n              \"Workers\": [\n                {\n                  \"Worker Number\": 0,\n                  \"Sort Method\": \"quicksort\",\n                  \"Sort Space Used\": 25,\n                  \"Sort Space Type\": \"Memory\"\n                },\n                {\n                  \"Worker Number\": 1,\n                  \"Sort Method\": \"quicksort\",\n                  \"Sort Space Used\": 25,\n                  \"Sort Space Type\": \"Memory\"\n                }\n              ],\n              \"Plans\": [\n                {\n                  \"Node Type\": \"Aggregate\",\n                  \"Strategy\": \"Hashed\",\n                  \"Partial Mode\": \"Partial\",\n                  \"Parent Relationship\": \"Outer\",\n                  \"Parallel Aware\": false,\n                  \"Async Capable\": false,\n                  \"Startup Cost\": 24328.94,\n                  \"Total Cost\": 24328.97,\n                  \"Plan Rows\": 3,\n                  \"Plan Width\": 173,\n                  \"Actual Startup Time\": 63.354,\n                  \"Actual Total Time\": 63.355,\n                  \"Actual Rows\": 3.00,\n                  \"Actual Loops\": 3,\n                  \"Disabled\": false,\n                  \"Group Key\": [\"reports.traffic\"],\n                  \"Planned Partitions\": 0,\n                  \"HashAgg Batches\": 1,\n                  \"Peak Memory Usage\": 32,\n                  \"Disk Usage\": 0,\n                  \"Shared Hit Blocks\": 9391,\n                  \"Shared Read Blocks\": 0,\n                  \"Shared Dirtied Blocks\": 0,\n                  \"Shared Written Blocks\": 0,\n                  \"Local Hit Blocks\": 0,\n                  \"Local Read Blocks\": 0,\n                  \"Local Dirtied Blocks\": 0,\n                  \"Local Written Blocks\": 0,\n                  \"Temp Read Blocks\": 0,\n                  \"Temp Written Blocks\": 0,\n                  \"Workers\": [\n                    {\n                      \"Worker Number\": 0,\n                      \"HashAgg Batches\": 1,\n                      \"Peak Memory Usage\": 32,\n                      \"Disk Usage\": 0\n                    },\n                    {\n                      \"Worker Number\": 1,\n                      \"HashAgg Batches\": 1,\n                      \"Peak Memory Usage\": 32,\n                      \"Disk Usage\": 0\n                    }\n                  ],\n                  \"Plans\": [\n                    {\n                      \"Node Type\": \"Seq Scan\",\n                      \"Parent Relationship\": \"Outer\",\n                      \"Parallel Aware\": true,\n                      \"Async Capable\": false,\n                      \"Relation Name\": \"reports\",\n                      \"Alias\": \"reports\",\n                      \"Startup Cost\": 0.00,\n                      \"Total Cost\": 10064.27,\n                      \"Plan Rows\": 67927,\n                      \"Plan Width\": 30,\n                      \"Actual Startup Time\": 0.006,\n                      \"Actual Total Time\": 13.942,\n                      \"Actual Rows\": 54214.33,\n                      \"Actual Loops\": 3,\n                      \"Disabled\": false,\n                      \"Shared Hit Blocks\": 9385,\n                      \"Shared Read Blocks\": 0,\n                      \"Shared Dirtied Blocks\": 0,\n                      \"Shared Written Blocks\": 0,\n                      \"Local Hit Blocks\": 0,\n                      \"Local Read Blocks\": 0,\n                      \"Local Dirtied Blocks\": 0,\n                      \"Local Written Blocks\": 0,\n                      \"Temp Read Blocks\": 0,\n                      \"Temp Written Blocks\": 0,\n                      \"Workers\": [\n                      ]\n                    }\n                  ]\n                }\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    \"Planning\": {\n      \"Shared Hit Blocks\": 0,\n      \"Shared Read Blocks\": 0,\n      \"Shared Dirtied Blocks\": 0,\n      \"Shared Written Blocks\": 0,\n      \"Local Hit Blocks\": 0,\n      \"Local Read Blocks\": 0,\n      \"Local Dirtied Blocks\": 0,\n      \"Local Written Blocks\": 0,\n      \"Temp Read Blocks\": 0,\n      \"Temp Written Blocks\": 0\n    },\n    \"Planning Time\": 0.133,\n    \"Triggers\": [\n    ],\n    \"Execution Time\": 67.822\n  }\n]"
+        }
+    ]
+}

@@ -1,0 +1,81 @@
+{
+    "utc": "2026-10-12T00:37:46+00:00",
+    "reports": 162643,
+    "runs": [
+        {
+            "duration_seconds": 1.8963589668273926,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 1878.53,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 0.7368669509887695,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 729.1300000000001,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 1.0132379531860352,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 1002.85,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 0.9605121612548828,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 951.3199999999998,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 2.3028621673583984,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 2290.44,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 1.368666172027588,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 1357.5700000000002,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 0.8684730529785156,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 859.3099999999997,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 1.6950740814208984,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 1685.0999999999997,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 1.883551836013794,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 1873.3100000000009,
+            "output_bytes": 21479
+        },
+        {
+            "duration_seconds": 0.9820828437805176,
+            "sql_count": 66,
+            "reports_sql_count": 63,
+            "sql_milliseconds": 973.9000000000001,
+            "output_bytes": 21479
+        }
+    ],
+    "state_count_plan": [
+        {
+            "QUERY PLAN": "[\n  {\n    \"Plan\": {\n      \"Node Type\": \"Aggregate\",\n      \"Strategy\": \"Plain\",\n      \"Partial Mode\": \"Finalize\",\n      \"Parallel Aware\": false,\n      \"Async Capable\": false,\n      \"Startup Cost\": 11573.70,\n      \"Total Cost\": 11573.71,\n      \"Plan Rows\": 1,\n      \"Plan Width\": 8,\n      \"Actual Startup Time\": 11.127,\n      \"Actual Total Time\": 13.200,\n      \"Actual Rows\": 1.00,\n      \"Actual Loops\": 1,\n      \"Disabled\": false,\n      \"Shared Hit Blocks\": 9385,\n      \"Shared Read Blocks\": 0,\n      \"Shared Dirtied Blocks\": 0,\n      \"Shared Written Blocks\": 0,\n      \"Local Hit Blocks\": 0,\n      \"Local Read Blocks\": 0,\n      \"Local Dirtied Blocks\": 0,\n      \"Local Written Blocks\": 0,\n      \"Temp Read Blocks\": 0,\n      \"Temp Written Blocks\": 0,\n      \"Plans\": [\n        {\n          \"Node Type\": \"Gather\",\n          \"Parent Relationship\": \"Outer\",\n          \"Parallel Aware\": false,\n          \"Async Capable\": false,\n          \"Startup Cost\": 11573.48,\n          \"Total Cost\": 11573.69,\n          \"Plan Rows\": 2,\n          \"Plan Width\": 8,\n          \"Actual Startup Time\": 11.074,\n          \"Actual Total Time\": 13.196,\n          \"Actual Rows\": 3.00,\n          \"Actual Loops\": 1,\n          \"Disabled\": false,\n          \"Workers Planned\": 2,\n          \"Workers Launched\": 2,\n          \"Single Copy\": false,\n          \"Shared Hit Blocks\": 9385,\n          \"Shared Read Blocks\": 0,\n          \"Shared Dirtied Blocks\": 0,\n          \"Shared Written Blocks\": 0,\n          \"Local Hit Blocks\": 0,\n          \"Local Read Blocks\": 0,\n          \"Local Dirtied Blocks\": 0,\n          \"Local Written Blocks\": 0,\n          \"Temp Read Blocks\": 0,\n          \"Temp Written Blocks\": 0,\n          \"Plans\": [\n            {\n              \"Node Type\": \"Aggregate\",\n              \"Strategy\": \"Plain\",\n              \"Partial Mode\": \"Partial\",\n              \"Parent Relationship\": \"Outer\",\n              \"Parallel Aware\": false,\n              \"Async Capable\": false,\n              \"Startup Cost\": 10573.48,\n              \"Total Cost\": 10573.49,\n              \"Plan Rows\": 1,\n              \"Plan Width\": 8,\n              \"Actual Startup Time\": 9.544,\n              \"Actual Total Time\": 9.545,\n              \"Actual Rows\": 1.00,\n              \"Actual Loops\": 3,\n              \"Disabled\": false,\n              \"Shared Hit Blocks\": 9385,\n              \"Shared Read Blocks\": 0,\n              \"Shared Dirtied Blocks\": 0,\n              \"Shared Written Blocks\": 0,\n              \"Local Hit Blocks\": 0,\n              \"Local Read Blocks\": 0,\n              \"Local Dirtied Blocks\": 0,\n              \"Local Written Blocks\": 0,\n              \"Temp Read Blocks\": 0,\n              \"Temp Written Blocks\": 0,\n              \"Workers\": [\n              ],\n              \"Plans\": [\n                {\n                  \"Node Type\": \"Seq Scan\",\n                  \"Parent Relationship\": \"Outer\",\n                  \"Parallel Aware\": true,\n                  \"Async Capable\": false,\n                  \"Relation Name\": \"reports\",\n                  \"Alias\": \"reports\",\n                  \"Startup Cost\": 0.00,\n                  \"Total Cost\": 10403.90,\n                  \"Plan Rows\": 67834,\n                  \"Plan Width\": 0,\n                  \"Actual Startup Time\": 0.006,\n                  \"Actual Total Time\": 8.066,\n                  \"Actual Rows\": 54146.33,\n                  \"Actual Loops\": 3,\n                  \"Disabled\": false,\n                  \"Filter\": \"(((traffic)::text = 'load'::text) AND ((state)::text = 'completed'::text))\",\n                  \"Rows Removed by Filter\": 68,\n                  \"Shared Hit Blocks\": 9385,\n                  \"Shared Read Blocks\": 0,\n                  \"Shared Dirtied Blocks\": 0,\n                  \"Shared Written Blocks\": 0,\n                  \"Local Hit Blocks\": 0,\n                  \"Local Read Blocks\": 0,\n                  \"Local Dirtied Blocks\": 0,\n                  \"Local Written Blocks\": 0,\n                  \"Temp Read Blocks\": 0,\n                  \"Temp Written Blocks\": 0,\n                  \"Workers\": [\n                  ]\n                }\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    \"Planning\": {\n      \"Shared Hit Blocks\": 0,\n      \"Shared Read Blocks\": 0,\n      \"Shared Dirtied Blocks\": 0,\n      \"Shared Written Blocks\": 0,\n      \"Local Hit Blocks\": 0,\n      \"Local Read Blocks\": 0,\n      \"Local Dirtied Blocks\": 0,\n      \"Local Written Blocks\": 0,\n      \"Temp Read Blocks\": 0,\n      \"Temp Written Blocks\": 0\n    },\n    \"Planning Time\": 0.025,\n    \"Triggers\": [\n    ],\n    \"Execution Time\": 13.213\n  }\n]"
+        }
+    ]
+}

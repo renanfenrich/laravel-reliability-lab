@@ -1,0 +1,10 @@
+{
+  "reports": 162643,
+  "snapshot": "2026-10-12T00:41:54Z",
+  "identical_report_series": 63,
+  "before_report_queries": 63,
+  "after_report_queries": 1,
+  "before_median_seconds": 0.9742289781570435,
+  "after_median_seconds": 0.054773926734924316,
+  "notes": "Ten sequential CLI samples per version, same report cardinality and frozen whole-second snapshot; baseline class from merged Git source executes in new pod. Live background activity/warm caches not isolated. Microsecond-boundary difference documented separately. Not a capacity result."
+}

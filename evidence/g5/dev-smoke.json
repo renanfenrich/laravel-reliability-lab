@@ -1,0 +1,21 @@
+{
+  "start": "2026-10-12T01:23:07Z",
+  "end": "2026-10-12T01:23:07Z",
+  "source_sha": "106edc178c87dab300ed2ac64f6f5e3e0e9c111e",
+  "accept_status": 202,
+  "accept_latency_seconds": 0.061217916023451835,
+  "completion_wait_seconds": 0.3041241299943067,
+  "report": {
+    "id": "da96ac2a-9d1d-4a83-b60d-b6bea0b94806",
+    "state": "completed",
+    "attempts": 1,
+    "result": {
+      "checksum": "b0e5fc962f7fbf6e377eab41228a5e65bf7a1cb2dc0429a002adabf3e0201b6e"
+    },
+    "error": null,
+    "deadline_met": null,
+    "overdue": false
+  },
+  "result": "PASS",
+  "note": "Current Docker image; Compose stores preserved."
+}

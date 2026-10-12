@@ -1,9 +1,34 @@
-# G5 validation — in progress
+# G5 validation — complete locally
 
-G4 PR #4 is merged after both exact-head hosted runs succeeded. G5 is authorized locally only, with no hosted CI/publication claim. App source 2294e28, experiment harness 7756beb; pinned versions/resources unchanged.
+Status: READY FOR HUMAN REVIEW. G4 PR #4 merged at 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, after both hosted validate runs succeeded for source 806cf97d171900650b9b1d183a6a9052c5593dfd. G5 execution is authorized locally only; no G5 hosted CI, push, PR, merge or release is claimed.
 
-Passed so far: baseline/whole-second profile on 162,643 reports (all 63 report-derived series equal, 63 to one report queries, ten-run median 0.974 to 0.055 seconds); 22 application tests/265 assertions; 13 deterministic rule fixtures; native independent probe contract; Terraform/deterministic manifests; 63 strict schema objects/no skips and server dry-run; current Kubernetes idempotent journey and nine targets/66 provisioned dashboard queries with correlated worker logs. Current stack deployment preserved persistent stores. Preload output and raw profiles are in evidence/g5.
+Application source 2294e28, primary experiment harness 7756bebb05d5be76a1ad89d74c6835df91fbea35, lower confirmation 106edc178c87dab300ed2ac64f6f5e3e0e9c111e. Later commits record fixtures/documentation/evidence; application checksum/resources/dependencies remain the same. Actual image IDs and pinned dependency/tool versions are in runtime-versions.json and runtime-final.json. The local Docker tag is reused; image IDs/source checksums identify what actually ran.
 
-Initial boundary fixture failed (22 tests/263 assertions): corrected its expectation for simultaneous upper/lower-edge movement; retained tests-initial-failure.log. The fixed-microsecond profile equality check also failed, exposing old query-builder fractional timestamp truncation (17 load rows at the 1h lower edge). Both raw profiles/difference remain. Whole-second comparison isolates scan efficiency, and precise boundary tests validate the intended correction. No failures are suppressed.
+## Passed
 
-Pending: additional failed-scrape contract test added after preload checks, final application verification, completion of comparable load/ten-minute confirmation, telemetry continuity and resource analysis, final current-source dashboards/log checks and Compose development smoke. The running load has no established final outcome. Do not cite nonempty history as continuous collection. G5 hosted CI, actual 30-day attainment, independent-host generation, index/retention/resource/scheduler redesign, tracing, disaster recovery and release remain unexecuted.
+| Check | Actual result | Evidence under evidence/g5/ |
+|---|---|---|
+| Native SQL profile/series contract | Same 162,643 reports/whole-second snapshot, 63 report series equal, report statements 63 to one, total SQL 66 to four; ten-run median 0.974 to 0.055 seconds | profile-*-whole-second.json, profile-comparison.json |
+| Precise/zero/failure contracts and existing reliability tests | 23 tests/268 assertions; all windows/traffic, microsecond/exact edges, expired failed/unfinished/late reports, empty populations and failed HTTP scrape without fresh series; existing business/real-Redis recovery cases | verify-final.log |
+| Rule/runtime/Terraform/manifests | 13 deterministic short/long-window fixtures, independent restricted native probe contract, format/validation/deterministic generation | verify-final.log |
+| Schema/server dry-run | 63 strict objects, zero invalid/errors/skips; server validation passed | schema-validation.log, server-dry-run.log |
+| Increasing short load steps | 10/30/60 requests/s × 180 seconds passed; zero errors, all timely, no generator limitation; 60 had 99.685% <=500 ms | comparison-20261012T004243Z/ |
+| Sustained lower confirmation | 30 requests/s × 600 seconds, 18,000 acknowledged/committed/on-time, zero errors, p99 HTTP 68.13 ms, all <=500 ms, processing p99 0.181 seconds; both pods; physical/business drain | lower-confirmation-20261012T011052Z/ |
+| Evaluated telemetry coverage | First comparison 278 and lower confirmation 133 five-second evaluations, all exporter up=1; scrape timestamp gaps <=5.003 seconds, no active TelemetryUnavailable series; no missing required histories | Both result.json/resource_history and telemetry_summary |
+| Current Kubernetes dashboards/logs | Fresh eight-way idempotent journey, nine healthy targets, all 66 metric/log panel queries and correlated worker logs; checked again after load | smoke-postload.json, observability-postload.json and logs |
+| Compose | Current image started with stores preserved; committed synthetic report completed on attempt one | dev-up.log, dev-smoke.json |
+| Boundaries | Actual credential/private identity exclusion, image context, 15 deployments ready/four project units active | safety-final.log, private-identity-check.log, runtime-final.json |
+
+## Failed, retained and corrected
+
+The initial boundary fixture failed (22 tests/263 assertions) because its expectation ignored simultaneous upper/lower-edge movement; corrected suite passed. The fixed-microsecond profile equality check failed, exposing old query-builder timestamp truncation (17 load rows at the 1h lower edge); both raw profiles and profile-microsecond-difference.json remain. The new precision matches the documented deadline contract; whole-second comparison isolates query efficiency.
+
+The added failed-scrape fixture initially errored (23 tests/266 assertions, one error/one risky test) because facade partialMock removed connection configuration. verify-failed-scrape-fixture-error.log is retained; the native beforeExecuting hook now fails only the snapshot query, and final 23/268 passed. This fixture error was not a live collector outage.
+
+Sustained 60 requests/s failed processing timeliness and make g5-load exited nonzero: 36,000 committed/acknowledged, zero HTTP errors, p99 463.03 ms, 99.328% <=500 ms, no generator limitation; only 15,579 timely (43.275%), 20,421 misses, 5,662 unfinished at deadline observation. All later completed with misses unchanged. Its failed result remains separate from the passing lower confirmation; no failure is relabeled or suppressed. Available telemetry does not make processing reliable at that rate.
+
+## Limits and unexecuted checks
+
+No G5 hosted CI/publication, actual thirty-day attainment, exact capacity ceiling, independent-host generator, longer-duration soak, rates between 30 and 60, index/retention/resource/worker/scheduler redesign, tracing, new cloud/public route, external SMTP or disaster recovery. Profile is API-pod CLI execution; HTTP scrape duration is measured separately. Query-range evaluations are not independent raw scrape counts; alignment differs by one point for subintervals. Unmeasured time and healthy exporter up do not prove every request instrumentation event was captured. Shared host, data growth, cache state and sparse diagnostics limit root-cause attribution.
+
+Commands and observed exit codes are in commands.json; load/profile raw outputs retain exact UTC/epoch durations and source. Other command wall duration was not separately recorded; artifact mtime is explicitly not treated as command start. G1–G4 raw folders remain unchanged; root smoke/observability outputs were copied here and restored. Scope stayed in the dedicated lab, with no reset/flush/live restore/privileged system package/cloud provisioning. See capacity.md and ADR 014. Resume from docs/status.md rather than repeating completed discovery/experiments.

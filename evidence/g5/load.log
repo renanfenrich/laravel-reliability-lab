@@ -1,0 +1,16 @@
+2026-10-12T00:42:44Z START comparison 10 rps x180s
+2026-10-12T00:46:47Z STEP 10 p99 0.054397495987359434 errors 0.0 timely 1.0 generator_limited False
+2026-10-12T00:46:47Z START comparison 30 rps x180s
+2026-10-12T00:50:47Z STEP 30 p99 0.057315026002470404 errors 0.0 timely 1.0 generator_limited False
+2026-10-12T00:50:47Z START comparison 60 rps x180s
+2026-10-12T00:54:47Z STEP 60 p99 0.43707049600197934 errors 0.0 timely 1.0 generator_limited False
+2026-10-12T00:54:49Z CONFIRM 60 rps x600s
+Traceback (most recent call last):
+  File "/home/renanfenrich/Code/laravel-reliability-lab/scripts/g3-load.py", line 95, in <module>
+    if __name__=='__main__':main(sys.argv[1] if len(sys.argv)>1 else 'comparison',sys.argv[2] if len(sys.argv)>2 else 'g3')
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/renanfenrich/Code/laravel-reliability-lab/scripts/g3-load.py", line 87, in main
+    if mode=='comparison':assert result['confirmation_passed'],'Confirmation failed; retained evidence'
+                                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Confirmation failed; retained evidence
+make: *** [Makefile:41: g5-load] Error 1

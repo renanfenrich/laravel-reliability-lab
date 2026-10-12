@@ -1,0 +1,97 @@
+{
+  "utc": "2026-10-12T01:21:22Z",
+  "point_observations": {
+    "up{job=\"lab-exporter\"}": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "value": [
+          1791768082.107,
+          "1"
+        ]
+      }
+    ],
+    "scrape_duration_seconds{job=\"lab-exporter\"}": [
+      {
+        "metric": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "value": [
+          1791768082.109,
+          "0.075171062"
+        ]
+      }
+    ],
+    "lab_queue_notifications": [
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "value": [
+          1791768082.11,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "value": [
+          1791768082.11,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "value": [
+          1791768082.11,
+          "0"
+        ]
+      }
+    ],
+    "lab_reports{traffic=\"load\",state=~\"pending|processing\"}": [
+      {
+        "metric": {
+          "__name__": "lab_reports",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "pending",
+          "traffic": "load"
+        },
+        "value": [
+          1791768082.111,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "lab_reports",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "processing",
+          "traffic": "load"
+        },
+        "value": [
+          1791768082.111,
+          "0"
+        ]
+      }
+    ]
+  }
+}

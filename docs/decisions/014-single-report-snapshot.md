@@ -1,6 +1,6 @@
 # ADR 014 — one native report snapshot per scrape
 
-Status: accepted for authorized local G5 implementation. Higher-rate telemetry remained available in the measured comparison; sustained lower-rate confirmation is pending.
+Status: accepted for authorized local G5 implementation. Higher-rate telemetry remained available in the measured comparison; sustained 30 requests/s confirmation passed. Sustained 60 requests/s failed processing timeliness, and that limitation is retained.
 
 The G4 high-rate experiment lost exporter collection in 54 five-second evaluations. PostgreSQL CPU/WAL/lock observations suggest multiple sources of contention, not one established root cause. The G5 baseline directly measured 63 report-count statements per render plus three other SQL reads on 162,643 rows. Repeating state/overdue/window scans is independently avoidable work.
 

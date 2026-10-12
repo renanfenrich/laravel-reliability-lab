@@ -1,0 +1,129 @@
+{
+  "records": [
+    {
+      "command": "make build",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/build.log",
+      "artifact_last_modified_utc": "2026-10-12T00:38:41.976461+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make test",
+      "observed_exit_code": 2,
+      "log": "evidence/g5/tests-initial-failure.log",
+      "artifact_last_modified_utc": "2026-10-12T00:38:45.015811+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make build",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/build-corrected.log",
+      "artifact_last_modified_utc": "2026-10-12T00:39:11.917625+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make test",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/tests.log",
+      "artifact_last_modified_utc": "2026-10-12T00:39:14.462388+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make deploy",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/deploy.log",
+      "artifact_last_modified_utc": "2026-10-12T00:41:01.521962+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make verify",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/verify-preload.log",
+      "artifact_last_modified_utc": "2026-10-12T00:42:24.121468+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make g5-load",
+      "observed_exit_code": 2,
+      "log": "evidence/g5/load.log",
+      "artifact_last_modified_utc": "2026-10-12T01:05:50.276222+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output.",
+      "measurement_start_epoch": 1791765764.3568466,
+      "measurement_end_epoch": 1791767150.0112953,
+      "source_sha": "7756bebb05d5be76a1ad89d74c6835df91fbea35"
+    },
+    {
+      "command": "make build",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/build-final.log",
+      "artifact_last_modified_utc": "2026-10-12T01:07:49.244239+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make verify",
+      "observed_exit_code": 2,
+      "log": "evidence/g5/verify-failed-scrape-fixture-error.log",
+      "artifact_last_modified_utc": "2026-10-12T01:07:54.259240+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make build",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/build-fixture-corrected.log",
+      "artifact_last_modified_utc": "2026-10-12T01:10:07.265267+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "make verify",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/verify-final.log",
+      "artifact_last_modified_utc": "2026-10-12T01:10:28.563336+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output."
+    },
+    {
+      "command": "python3 -u scripts/g5-confirm.py evidence/g5/comparison-20261012T004243Z/result.json",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/lower-confirmation.log",
+      "artifact_last_modified_utc": "2026-10-12T01:21:54.236126+00:00",
+      "timing_note": "Artifact last-modified time is not command start; full wall duration not separately recorded unless included below or in raw experiment/profile output.",
+      "source_sha": "106edc178c87dab300ed2ac64f6f5e3e0e9c111e",
+      "measurement_start_epoch": 1791767453.5609214,
+      "measurement_end_epoch": 1791768114.0086331,
+      "scheduled_seconds": 600
+    },
+    {
+      "command": "make dev-up",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/dev-up.log",
+      "artifact_last_modified_utc": "2026-10-12T01:23:07.291370+00:00",
+      "timing_note": "Full wall duration not separately recorded; artifact mtime is not command start."
+    },
+    {
+      "command": "make smoke",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/smoke-postload.log",
+      "artifact_last_modified_utc": "2026-10-12T01:23:08.839036+00:00",
+      "timing_note": "Full wall duration not separately recorded; artifact mtime is not command start."
+    },
+    {
+      "command": "python3 scripts/observability-check.py",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/observability-postload.log",
+      "artifact_last_modified_utc": "2026-10-12T01:23:11.050317+00:00",
+      "timing_note": "Full wall duration not separately recorded; artifact mtime is not command start."
+    },
+    {
+      "command": "python3 scripts/verify-safety.py",
+      "observed_exit_code": 0,
+      "log": "evidence/g5/safety-final.log",
+      "artifact_last_modified_utc": "2026-10-12T01:25:44.145823+00:00",
+      "timing_note": "Full wall duration not separately recorded; artifact mtime is not command start."
+    }
+  ],
+  "profile_commands": "scripts/g5-profile.php piped via explicit dedicated kubectl exec; ten durations and UTC/snapshot/source/EXPLAIN in each profile JSON. The initial fixed-microsecond equality assertion exited one; raw difference is retained.",
+  "schema_commands": [
+    "docker run --rm -i ghcr.io/yannh/kubeconform:v0.7.0 -strict -summary -kubernetes-version 1.34.0",
+    "dedicated kubectl -n lab apply --dry-run=server -f .runtime/g5-manifest-list.json"
+  ],
+  "scope": "All workload commands use this repository/dedicated resources. G4 publication/merge evidence is g4-integration.json. G5 hosted CI/publication unexecuted."
+}

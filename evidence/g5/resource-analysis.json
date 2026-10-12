@@ -1,0 +1,2311 @@
+{
+  "step-10": {
+    "cpu": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 17,
+        "max": 0.0015150075235605962
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 17,
+        "max": 0.02272045688982851
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 0.1167396919573295
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 0.12273413963716331
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 0.008626938523324067
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 17,
+        "max": 0.005968522228379105
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 17,
+        "max": 0.028019100112916494
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 0.002644926125424536
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 0.0027516229416977515
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 0.00034494670575668763
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 17,
+        "max": 0.001086583356220827
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 17,
+        "max": 0.013418198077353257
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 17,
+        "max": 0.0004523186872417273
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 17,
+        "max": 0.3185990707689886
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 17,
+        "max": 0.016472290147367508
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 17,
+        "max": 0.023858253516611458
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 17,
+        "max": 0.05527352462958298
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 17,
+        "max": 0.014762867015579854
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 17,
+        "max": 0.06289040043200135
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 17,
+        "max": 0.06695716377060658
+      }
+    ],
+    "throttling": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 0.0041587201512351575
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 0.0034422940744976635
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 17,
+        "max": 3.0332759380130524e-05
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 17,
+        "max": 0.05372701709288036
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 17,
+        "max": 8.193462964699022e-05
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 17,
+        "max": 0.00021868705254216725
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      }
+    ],
+    "memory": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 17,
+        "max": 20447232.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 17,
+        "max": 61251584.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 45101056.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 46264320.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-9db5b5c4c-9jlnc"
+        },
+        "sample_count": 13,
+        "max": 41152512.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-9db5b5c4c-fsw2h"
+        },
+        "sample_count": 13,
+        "max": 41193472.0
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 40837120.0
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-db47bbd74-6c5vc"
+        },
+        "sample_count": 13,
+        "max": 40337408.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 17,
+        "max": 4141056.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-5cddf4777f-g6xk4"
+        },
+        "sample_count": 12,
+        "max": 208560128.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 17,
+        "max": 246349824.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 17,
+        "max": 3518464.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 17,
+        "max": 3178496.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-9db5b5c4c-9jlnc"
+        },
+        "sample_count": 13,
+        "max": 3018752.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-9db5b5c4c-fsw2h"
+        },
+        "sample_count": 13,
+        "max": 2756608.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 17,
+        "max": 3522560.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-db47bbd74-6c5vc"
+        },
+        "sample_count": 13,
+        "max": 2990080.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 17,
+        "max": 16891904.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 17,
+        "max": 137170944.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 17,
+        "max": 8470528.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 17,
+        "max": 173961216.0
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 17,
+        "max": 155623424.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 17,
+        "max": 6238208.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 17,
+        "max": 61722624.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-659c7b8689-gnflg"
+        },
+        "sample_count": 13,
+        "max": 65179648.0
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 17,
+        "max": 23183360.0
+      },
+      {
+        "labels": {
+          "container": "storage-init",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 13,
+        "max": 3928064.0
+      },
+      {
+        "labels": {
+          "container": "storage-init",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 13,
+        "max": 1359872.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 17,
+        "max": 40075264.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 17,
+        "max": 40886272.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-6c64d49769-flb5l"
+        },
+        "sample_count": 13,
+        "max": 39804928.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-6c64d49769-p2qln"
+        },
+        "sample_count": 13,
+        "max": 39563264.0
+      }
+    ],
+    "notifications": [
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "sample_count": 17,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "sample_count": 17,
+        "max": 1.0
+      }
+    ],
+    "exporter_scrape_seconds": [
+      {
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 49,
+        "max": 0.152321348
+      }
+    ],
+    "report_query_seconds": [
+      {
+        "labels": {
+          "__name__": "lab_report_query_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 49,
+        "max": 0.10617804527283
+      }
+    ],
+    "report_snapshot_age": [
+      {
+        "labels": {
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 49,
+        "max": 1.551361083984375
+      }
+    ],
+    "peak_sampled_project_pod_memory_bytes": 1612713984.0
+  },
+  "step-30": {
+    "cpu": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 0.001632275276310781
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 0.050710867544160744
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.3364264674082795
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.34421890122402504
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.008949316828214414
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 0.015542226443065086
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 0.012673433398950123
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.00665661222089428
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.007077604690435077
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0003489433123729373
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 0.0009147438957548622
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 0.012503783567934386
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 0.0004769272988263033
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 0.5141298155960711
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 0.012966420034148786
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 0.044877835074072336
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 0.05827618813705023
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 0.03507525523629073
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 0.13201321595115115
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 0.13725713717693833
+      }
+    ],
+    "throttling": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.0007676045703931141
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.0007388056206088992
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 0.002650138344249028
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 2.3295688354441935e-05
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 0.0011789590347336943
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      }
+    ],
+    "memory": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 20582400.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 71974912.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 46030848.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 45899776.0
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 41144320.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 3915776.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 223940608.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 3297280.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 3698688.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 3813376.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 15396864.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 139878400.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 8470528.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 179511296.0
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 151625728.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 6258688.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 93560832.0
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 23224320.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 40083456.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 39858176.0
+      }
+    ],
+    "notifications": [
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "sample_count": 16,
+        "max": 4.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "sample_count": 16,
+        "max": 2.0
+      }
+    ],
+    "exporter_scrape_seconds": [
+      {
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 0.177085121
+      }
+    ],
+    "report_query_seconds": [
+      {
+        "labels": {
+          "__name__": "lab_report_query_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 0.14135003089905
+      }
+    ],
+    "report_snapshot_age": [
+      {
+        "labels": {
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 1.5510141849517822
+      }
+    ],
+    "peak_sampled_project_pod_memory_bytes": 1118478336.0
+  },
+  "step-60": {
+    "cpu": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 0.0015969269627447082
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 0.08773801794920759
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.7581448287015825
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.6999060367275389
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.010601362632627766
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 0.030868826550770417
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 0.01262919059085016
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.014380261593341258
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.013580413016270339
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0003069941475582843
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 0.0007917652837940538
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 0.01551688693098387
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 0.0003842253521126834
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 1.1248317582025715
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 0.014206913442026485
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 0.07744482787468093
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 0.15206794092977158
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 0.058552536865783864
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 0.20954124212152178
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 0.211287741351808
+      }
+    ],
+    "throttling": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.64863850777649
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.5518829827855573
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 0.09256368018059104
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 0.005128938710815324
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 0.0031723356561571075
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 0.00011319185097889834
+      }
+    ],
+    "memory": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 16,
+        "max": 20070400.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 16,
+        "max": 73039872.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 42450944.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 42885120.0
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 41123840.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 16,
+        "max": 4694016.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 16,
+        "max": 205377536.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 16,
+        "max": 3895296.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 16,
+        "max": 3211264.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 16,
+        "max": 3526656.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 16,
+        "max": 15294464.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 16,
+        "max": 153096192.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 16,
+        "max": 8470528.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 16,
+        "max": 184954880.0
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 16,
+        "max": 154099712.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 16,
+        "max": 8151040.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 16,
+        "max": 95432704.0
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 16,
+        "max": 23465984.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 16,
+        "max": 46698496.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 16,
+        "max": 39866368.0
+      }
+    ],
+    "notifications": [
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "sample_count": 16,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "sample_count": 16,
+        "max": 1302.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "sample_count": 16,
+        "max": 2.0
+      }
+    ],
+    "exporter_scrape_seconds": [
+      {
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 0.510491588
+      }
+    ],
+    "report_query_seconds": [
+      {
+        "labels": {
+          "__name__": "lab_report_query_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 0.43679594993591
+      }
+    ],
+    "report_snapshot_age": [
+      {
+        "labels": {
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 48,
+        "max": 1.5518031120300293
+      }
+    ],
+    "peak_sampled_project_pod_memory_bytes": 1144737792.0
+  },
+  "sustained-60": {
+    "cpu": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 44,
+        "max": 0.0015659465140722005
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 44,
+        "max": 0.08712461478622525
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 0.7880574943402667
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 0.8154551376676733
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 0.012154206806465903
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 44,
+        "max": 0.0322434606330108
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 44,
+        "max": 0.015058317174389735
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 0.015008251585577292
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 0.014531590063822944
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 0.00034126795476926124
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 44,
+        "max": 0.0007209385900010786
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 44,
+        "max": 0.01721019672468821
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 44,
+        "max": 0.0003604384178832857
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 44,
+        "max": 1.255715657115208
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 44,
+        "max": 0.03133847362734514
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 44,
+        "max": 0.08438512257392916
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 44,
+        "max": 0.20231006293533987
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 44,
+        "max": 0.058080244641390846
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 44,
+        "max": 0.2056047385080553
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 44,
+        "max": 0.2073217490385986
+      }
+    ],
+    "throttling": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 0.5572775831873905
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 0.6287104807136897
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 44,
+        "max": 0.0002259249999999999
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 44,
+        "max": 0.15712647947445924
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 44,
+        "max": 0.006156697281924567
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 44,
+        "max": 0.0034789047041552303
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 44,
+        "max": 4.6124556494649056e-05
+      }
+    ],
+    "memory": [
+      {
+        "labels": {
+          "container": "alertmanager",
+          "pod": "alertmanager-c9474ff4f-slgvf"
+        },
+        "sample_count": 44,
+        "max": 20201472.0
+      },
+      {
+        "labels": {
+          "container": "alloy",
+          "pod": "alloy-6d6fc9cf66-b8xtc"
+        },
+        "sample_count": 44,
+        "max": 73306112.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 44449792.0
+      },
+      {
+        "labels": {
+          "container": "api",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 43368448.0
+      },
+      {
+        "labels": {
+          "container": "exporter",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 41431040.0
+      },
+      {
+        "labels": {
+          "container": "gateway",
+          "pod": "gateway-cd9dfc89d-zdmtz"
+        },
+        "sample_count": 44,
+        "max": 4526080.0
+      },
+      {
+        "labels": {
+          "container": "grafana",
+          "pod": "grafana-7c55f767bc-5w9pq"
+        },
+        "sample_count": 44,
+        "max": 241934336.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-q9p24"
+        },
+        "sample_count": 44,
+        "max": 3796992.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "api-5dcbcf5bb7-strdg"
+        },
+        "sample_count": 44,
+        "max": 3579904.0
+      },
+      {
+        "labels": {
+          "container": "http",
+          "pod": "exporter-7654ccdb-pckm2"
+        },
+        "sample_count": 44,
+        "max": 3788800.0
+      },
+      {
+        "labels": {
+          "container": "kube-state-metrics",
+          "pod": "kube-state-metrics-7f6f6875d7-fpwwm"
+        },
+        "sample_count": 44,
+        "max": 14983168.0
+      },
+      {
+        "labels": {
+          "container": "loki",
+          "pod": "loki-597488bd7d-hrbbn"
+        },
+        "sample_count": 44,
+        "max": 176160768.0
+      },
+      {
+        "labels": {
+          "container": "mailpit",
+          "pod": "mailpit-55c5466dc-r8n2d"
+        },
+        "sample_count": 44,
+        "max": 8470528.0
+      },
+      {
+        "labels": {
+          "container": "postgres",
+          "pod": "postgres-5f7965d6c4-rwngq"
+        },
+        "sample_count": 44,
+        "max": 195481600.0
+      },
+      {
+        "labels": {
+          "container": "prometheus",
+          "pod": "prometheus-5497f6dd5c-qqg5h"
+        },
+        "sample_count": 44,
+        "max": 157962240.0
+      },
+      {
+        "labels": {
+          "container": "redis",
+          "pod": "redis-587dcb4467-nmtb2"
+        },
+        "sample_count": 44,
+        "max": 17514496.0
+      },
+      {
+        "labels": {
+          "container": "scheduler",
+          "pod": "scheduler-5c887fb6f-8zdzd"
+        },
+        "sample_count": 44,
+        "max": 102019072.0
+      },
+      {
+        "labels": {
+          "container": "simulator",
+          "pod": "simulator-d4bb56bcd-cfxm2"
+        },
+        "sample_count": 44,
+        "max": 23252992.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-8ffns"
+        },
+        "sample_count": 44,
+        "max": 62230528.0
+      },
+      {
+        "labels": {
+          "container": "worker",
+          "pod": "worker-5857f46b7c-tb2vz"
+        },
+        "sample_count": 44,
+        "max": 40611840.0
+      }
+    ],
+    "notifications": [
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "sample_count": 44,
+        "max": 0.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "sample_count": 44,
+        "max": 8215.0
+      },
+      {
+        "labels": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "sample_count": 44,
+        "max": 2.0
+      }
+    ],
+    "exporter_scrape_seconds": [
+      {
+        "labels": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 132,
+        "max": 0.6425582
+      }
+    ],
+    "report_query_seconds": [
+      {
+        "labels": {
+          "__name__": "lab_report_query_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 132,
+        "max": 0.56399202346802
+      }
+    ],
+    "report_snapshot_age": [
+      {
+        "labels": {
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "sample_count": 132,
+        "max": 1.551086187362671
+      }
+    ],
+    "peak_sampled_project_pod_memory_bytes": 1213333504.0
+  },
+  "notes": "15-second resource evaluation samples; five-second telemetry samples. Maxima are sampled observations, not exhaustive peaks. Sparse waits cannot isolate a root cause. No resource/version changes."
+}
