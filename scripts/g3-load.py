@@ -20,7 +20,7 @@ def notification_depth():
  command="REDISCLI_AUTH=\"$REDIS_PASSWORD\" redis-cli --raw EVAL 'return cjson.encode({ready=redis.call(\"LLEN\",KEYS[1]),reserved=redis.call(\"ZCARD\",KEYS[2]),delayed=redis.call(\"ZCARD\",KEYS[3])})' 3 queues:reports queues:reports:reserved queues:reports:delayed"
  return json.loads(kube('exec','deployment/redis','--','sh','-c',command))
 def main(mode,goal='g3'):
- assert goal in ['g3','g4']
+ assert goal in ['g3','g4','g5']
  assert mode in ['baseline','comparison']
  folder=ROOT/'evidence'/goal/(mode+'-'+time.strftime('%Y%m%dT%H%M%SZ',time.gmtime()));folder.mkdir(parents=True)
  def write(name,value):(folder/name).write_text(json.dumps(value,indent=2)+'\n')
@@ -36,7 +36,7 @@ def main(mode,goal='g3'):
    diagnostics.append(row);write('diagnostics.json',diagnostics);stop.wait(5)
  thread=threading.Thread(target=sample);thread.start()
  try:
-  if goal=='g4':assert all(v==0 for v in notification_depth().values()),'Start with physically drained notification state'
+  if goal in ['g4','g5']:assert all(v==0 for v in notification_depth().values()),'Start with physically drained notification state'
   with forward('gateway',8080) as base,forward('prometheus',9090) as prom:
    for rps in ([60] if mode=='baseline' else [10,30,60]):
     print(utc(),'START',mode,rps,'rps x180s',flush=True)
@@ -46,10 +46,10 @@ def main(mode,goal='g3'):
     if step['saturation_observed'] or step['generator_limited']:break
    drain=time.monotonic()+300
    while time.monotonic()<drain:
-    if all(cohort(s['prefix'])['unfinished']==0 for s in result['steps']) and (goal!='g4' or all(v==0 for v in notification_depth().values())):break
+    if all(cohort(s['prefix'])['unfinished']==0 for s in result['steps']) and (goal not in ['g4','g5'] or all(v==0 for v in notification_depth().values())):break
     time.sleep(3)
    result['backlog_drained']=all(cohort(s['prefix'])['unfinished']==0 for s in result['steps'])
-   if goal=='g4':
+   if goal in ['g4','g5']:
     result['notification_depth_before_confirmation']=notification_depth()
     assert all(v==0 for v in result['notification_depth_before_confirmation'].values()),'Notifications did not drain; confirmation unexecuted'
    result['drained_cohorts']=[cohort(s['prefix']) for s in result['steps']]
@@ -62,12 +62,28 @@ def main(mode,goal='g3'):
     result['confirmation_passed']=not c['saturation_observed'] and not c['generator_limited'] and c['both_replicas_used']
    end=time.time();start=min(s['start_epoch'] for s in result['steps'])
    expressions={'notifications':'lab_queue_notifications','dispatch':'lab_dispatch_total','transport_failures':'lab_notification_failures_total','fpm_queue':'phpfpm_listen_queue{job="api-fpm"}','fpm_active':'phpfpm_active_processes{job="api-fpm"}','pg_waits':'lab_postgres_sessions','pg_stats':'rate(lab_postgres_stat_total[1m])','redis_queue':'lab_redis_queue_jobs','cpu':'sum by(pod,container)(rate(container_cpu_usage_seconds_total{namespace="lab",container!=""}[1m]))','throttling':'sum by(pod,container)(rate(container_cpu_cfs_throttled_seconds_total{namespace="lab",container!=""}[1m]))','memory':'sum by(pod,container)(container_memory_working_set_bytes{namespace="lab",container!=""})','reports':'lab_reports','host_cpu':'sum(rate(lab_host_cpu_seconds_total{mode!="idle"}[1m]))','host_memory':'lab_host_memory_bytes{kind="MemAvailable"}'}
+   if goal=='g5':
+    expressions.update(exporter_up='up{job="lab-exporter"}',exporter_scrape_seconds='scrape_duration_seconds{job="lab-exporter"}',exporter_scrape_timestamp='timestamp(up{job="lab-exporter"})',report_query_seconds='lab_report_query_seconds',report_snapshot_age='time()-lab_report_snapshot_seconds',telemetry_alert='ALERTS{alertname="TelemetryUnavailable"}')
    if goal=='g3':
     for name in ['notifications','transport_failures']:expressions.pop(name)
-   result['resource_history']={name:g2.promquery(prom,expr,start,end) for name,expr in expressions.items()}
+   result['resource_history']={name:g2.promquery(prom,expr,start,end,step=5 if goal=='g5' and name.startswith(('exporter','report_','telemetry')) else 15) for name,expr in expressions.items()}
+   if goal=='g5':
+    def telemetry_summary(begin,finish):
+     up=result['resource_history']['exporter_up']; timestamps=result['resource_history']['exporter_scrape_timestamp']
+     values=[(t,float(v)) for series in up for t,v in series['values'] if begin<=t<=finish]
+     stamps=[(t,float(v)) for series in timestamps for t,v in series['values'] if begin<=t<=finish]
+     unique=sorted(set(v for t,v in stamps)); expected=int((finish-begin)//5)+1
+     return {'start_epoch':begin,'end_epoch':finish,'expected_evaluation_points_approximately':expected,'observed_evaluation_points':len(values),
+             'down_evaluation_points':sum(v==0 for t,v in values),'max_observed_scrape_age_seconds':max((t-v for t,v in stamps),default=None),
+             'max_observed_scrape_gap_seconds':max((b-a for a,b in zip(unique,unique[1:])),default=None),
+             'notes':'Five-second query-range evaluations; not independent raw scrapes. timestamp(up) detects stale last scrapes. Alignment can differ by one evaluation; empty series remain missing. ALERTS absent with healthy up means no active alert, not unknown converted to zero.'}
+    result['telemetry_summary']={'all':telemetry_summary(start,end),'steps':[telemetry_summary(s['start_epoch'],s['end_epoch']) for s in result['steps']]}
+    if 'confirmation' in result:result['telemetry_summary']['confirmation']=telemetry_summary(result['confirmation']['start_epoch'],result['confirmation']['end_epoch'])
    result['missing_resource_history']=[name for name,values in result['resource_history'].items() if not values]
    result['pods_after']=pods();result['end']=utc();write('result.json',result)
-   if goal=='g4':assert not result['missing_resource_history'],'Missing diagnostics; retain failure'
+   if goal in ['g4','g5']:
+    required_missing=[name for name in result['missing_resource_history'] if name!='telemetry_alert']
+    assert not required_missing,'Missing diagnostics; retain failure'
    if mode=='comparison':assert result['confirmation_passed'],'Confirmation failed; retained evidence'
  finally:
   stop.set();thread.join(timeout=10)

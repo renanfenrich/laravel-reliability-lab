@@ -2,6 +2,7 @@
 // Execute on the dedicated API pod: php /dev/stdin <snapshot-UTC> <source-SHA>.
 require '/app/vendor/autoload.php';
 $app=require '/app/bootstrap/app.php'; $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+if(isset($argv[3])) require $argv[3]; // Optional trusted baseline class copied from merged Git source.
 Illuminate\Support\Carbon::setTestNow(Illuminate\Support\Carbon::parse($argv[1]));
 $db=Illuminate\Support\Facades\DB::class;
 $rows=$db::table('reports')->count(); $runs=[]; $queries=[];
