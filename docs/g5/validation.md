@@ -1,6 +1,8 @@
-# G5 validation — complete locally
+# G5 validation
 
-Status: READY FOR HUMAN REVIEW. G4 PR #4 merged at 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, after both hosted validate runs succeeded for source 806cf97d171900650b9b1d183a6a9052c5593dfd. G5 execution is authorized locally only; no G5 hosted CI, push, PR, merge or release is claimed.
+## Original lab run — 2026-10-12 UTC
+
+G4 PR #4 merged at 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, after both hosted validate runs succeeded for source 806cf97d171900650b9b1d183a6a9052c5593dfd. The original G5 run was local. The [publication review](#publication-review) below records the later checks.
 
 Application source 2294e28, primary experiment harness 7756bebb05d5be76a1ad89d74c6835df91fbea35, lower confirmation 106edc178c87dab300ed2ac64f6f5e3e0e9c111e. Later commits record fixtures/documentation/evidence; application checksum/resources/dependencies remain the same. Actual image IDs and pinned dependency/tool versions are in runtime-versions.json and runtime-final.json. The local Docker tag is reused; image IDs/source checksums identify what actually ran.
 
@@ -29,6 +31,23 @@ Sustained 60 requests/s failed processing timeliness and make g5-load exited non
 
 ## Limits and unexecuted checks
 
-No G5 hosted CI/publication, actual thirty-day attainment, exact capacity ceiling, independent-host generator, longer-duration soak, rates between 30 and 60, index/retention/resource/worker/scheduler redesign, tracing, new cloud/public route, external SMTP or disaster recovery. Profile is API-pod CLI execution; HTTP scrape duration is measured separately. Query-range evaluations are not independent raw scrape counts; alignment differs by one point for subintervals. Unmeasured time and healthy exporter up do not prove every request instrumentation event was captured. Shared host, data growth, cache state and sparse diagnostics limit root-cause attribution.
+The original measurement did not cover hosted CI, publication, actual thirty-day attainment, exact capacity ceiling, independent-host generator, longer-duration soak, rates between 30 and 60, index/retention/resource/worker/scheduler redesign, tracing, new cloud/public route, external SMTP or disaster recovery. Profile is API-pod CLI execution; HTTP scrape duration is measured separately. Query-range evaluations are not independent raw scrape counts; alignment differs by one point for subintervals. Unmeasured time and healthy exporter up do not prove every request instrumentation event was captured. Shared host, data growth, cache state and sparse diagnostics limit root-cause attribution.
 
 Commands and observed exit codes are in commands.json; load/profile raw outputs retain exact UTC/epoch durations and source. Other command wall duration was not separately recorded; artifact mtime is explicitly not treated as command start. G1–G4 raw folders remain unchanged; root smoke/observability outputs were copied here and restored. Scope stayed in the dedicated lab, with no reset/flush/live restore/privileged system package/cloud provisioning. See capacity.md and ADR 014. Resume from docs/status.md rather than repeating completed discovery/experiments.
+
+
+## Publication review
+
+Reviewed on 2026-12-26 from 23:30:01 to 23:30:22 UTC on `160c1622dfb394b81c51092390e22088168b37dc`. The application code and original evidence are unchanged. These checks are separate from the October load experiment.
+
+| Check | Observed result |
+| --- | --- |
+| `python3 -m unittest discover -s tests -p 'test_g5.py' -v` | 7 tests passed on Python 3.15.3. Checked 72,000 recorded HTTP samples, deadline counts, both profiles and 278 + 133 five-second evaluations. Negative cases cover partial histories, stale data, alert state, invalid input and incomplete drain. |
+| `make build`, `make test` | PHP 8.4.26, PostgreSQL 18.0, Redis 8.2.2. 23 tests, 274 assertions passed, including the additional checks when the deadline window advances by one microsecond. |
+| PHP-FPM and NGINX configuration, `make g3-runtime`, `python3 scripts/verify-safety.py` | Passed, including independent liveness with all four application children suspended and runtime credential exclusion. |
+| `make rules`, Alertmanager configuration, `python3 scripts/check-manifests.py`, strict kubeconform for Kubernetes 1.34.0 | Both rule files passed. Configuration and generation passed. All 63 objects valid, zero skipped. |
+| Terraform 1.16.5 `fmt -check` and `validate` | Passed in an isolated copy using the local provider. No apply. |
+
+For new G5 runs, `confirmation_passed` describes the load thresholds. The separate `validation_passed` flag also requires the full five-second telemetry grid and a drained business cohort and notification queue for a successful confirmation. The preserved October JSON files predate that flag. The CI replay validates the recorded data and does not generate new load.
+
+The December review did not repeat the Kubernetes smoke, dashboards, server-side dry run or live load. For hosted checks and the review outcome, use the GitHub PR for this revision. The seven original logs with terminal whitespace remain byte-for-byte intact.

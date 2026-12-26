@@ -1,6 +1,8 @@
-# Lab resume state — G3 merged; G4 complete locally, READY FOR HUMAN REVIEW
+# Lab status — G5 report telemetry
 
-Current summary (2026-10-11): G3 is approved and merged (PR #3); G4 is complete locally on feat/g4-dispatch-deduplication. G4 publication/merge remains unauthorized. Resume from the latest entry and docs/g4/validation.md; older entries preserve historical states. Earlier entries preserve historical states and are superseded by the latest entry below.
+G4 merged in [PR #4](https://github.com/renanfenrich/laravel-reliability-lab/pull/4). For G5, start with the [validation record](g5/validation.md), [capacity measurements](g5/capacity.md) and the last entry below. The previous entries describe earlier states of the lab, including resource availability and publication decisions at the time.
+
+## Historical G1 handoff
 
 Goal status: G1 complete and approved; release 0.1.0 published under explicit authorization. All phases A/B/C/D are complete. No PR, merge, or AWS/cloud resource was created. Hosted CI was in progress at the publication check; its final result is not established here. The documentation follow-up was reviewed and explicitly approved by the user for push and merge. renanfenrich owns Git flow. The former separate reviewer requirement was removed by the owner; see the latest status entry.
 
@@ -282,3 +284,10 @@ Final make verify exited zero: 23 tests/268 assertions including failed scrape w
 Evidence/g5/ retains raw versions/configuration/SHA/UTC results, profiles/EXPLAIN/series, complete evaluated scrape histories, resource/wait samples, direct queue point, failed higher run and passing lower confirmation, tests/safety and commands. Pod peak sampled working set ~1.50 GiB; PostgreSQL sampled CPU max ~1.256 cores, frequent WAL waits and growing processing queue identify remaining pressure without isolating one root cause. Initial boundary and failed-scrape fixture errors, and precision equality failure, are retained and corrected explicitly. Other commands' full wall time was not separately recorded; artifact mtime is not represented as command start. G1–G4 raw folders/root evidence are preserved.
 
 Next session read this entry, docs/goals/G5.md, docs/g5/validation.md/capacity.md and Git status. Review local commits/evidence, then obtain owner publication/integration authorization before pushing. No G5 hosted CI passed claim, release/version, actual thirty-day SLO, precise capacity ceiling or disaster-recovery proof. No implementation work remains under G5's bounded acceptance. A future goal could measure the sustained worker/SQL processing critical path; do not implement scaling/index/admission/retention changes or repeat load tests automatically.
+
+
+## G5 publication review — 2026-12-26 UTC
+
+The owner authorized a ready PR and integration after review. Development and Git flow belong to `renanfenrich`. The current review requirement for this change names `octavariumdigitalpartners`. Check the PR for approval and CI against its final revision. No release, deployment or social publication is part of this change.
+
+At `160c162` the [review checks](g5/validation.md#publication-review) passed. The original measurements remain unchanged. The higher sustained rate still fails. Test durable processing and database contention separately before changing resources or claiming a bottleneck. The review did not start a cluster or repeat the load generator.
