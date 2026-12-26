@@ -1,0 +1,3852 @@
+[
+  {
+    "utc": "2026-10-12T00:42:43Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:42:48Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:42:54Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:42:59Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:04Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:09Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:14Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:19Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:24Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:30Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:35Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:43:40Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:45Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:50Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:43:55Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:00Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:05Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:11Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:16Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:21Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:26Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:31Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:36Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:41Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:47Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:52Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:44:57Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:02Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:07Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:12Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IPC",
+        "wait_event": "BgworkerShutdown",
+        "sessions": 1,
+        "max_transaction_seconds": 0.031
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:45:17Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:22Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:28Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:33Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:38Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:43Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:48Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:45:53Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:45:58Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:04Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:09Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:14Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:19Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:24Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:29Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:34Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:40Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:45Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:50Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:46:55Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:47:00Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:05Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:10Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:15Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:21Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:47:26Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:31Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:36Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:47:41Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:46Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:51Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:47:57Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:02Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:07Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:48:12Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:48:17Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:22Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 3,
+        "max_transaction_seconds": 0.028
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:48:27Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:48:32Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:38Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:43Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:48Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:48:53Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:48:58Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:03Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:08Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:13Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:19Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:24Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:29Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:34Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:39Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:44Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:49Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:49:54Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:00Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:05Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:50:10Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:50:15Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:20Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:25Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:30Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:35Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:41Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:46Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:51Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:50:56Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:01Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:06Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:11Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:17Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:22Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:27Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:32Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:37Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:42Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:47Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:51:53Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:51:58Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:03Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:08Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:13Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:52:18Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:23Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:28Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.055
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:52:34Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:52:39Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.029
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:52:44Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:49Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:52:54Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:52:59Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.06
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:05Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:53:10Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:53:15Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.077
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:20Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:53:25Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:53:30Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:35Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:41Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:46Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:51Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:53:56Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:01Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:06Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:11Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:17Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:22Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:27Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:32Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:37Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:42Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 3,
+        "max_transaction_seconds": 0.029
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:47Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:54:52Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:54:58Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:03Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:08Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.043
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:13Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:18Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:23Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:29Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:34Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.031
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:55:39Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:44Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:49Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:54Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:55:59Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:05Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:56:10Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:15Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:20Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:25Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.05
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:30Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:35Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.061
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:40Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 2,
+        "max_transaction_seconds": 0.129
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:45Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:56:51Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:56:56Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:01Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:06Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:11Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:57:16Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:57:21Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:27Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.014
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:32Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:37Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:42Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:57:47Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:57:53Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:57:58Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:58:03Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:58:08Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:13Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.015
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:18Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:23Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:29Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:34Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:39Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:44Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:49Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.038
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:58:54Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:00Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:05Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T00:59:10Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:15Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:20Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:25Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:30Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 2,
+        "max_transaction_seconds": 0.034
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.032
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.037
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.034
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:36Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 3,
+        "max_transaction_seconds": 0.017
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.028
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.033
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.029
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:41Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.047
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:46Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:51Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T00:59:56Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:01Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.01
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.01
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:06Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:12Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.03
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:17Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:22Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:27Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:32Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 3,
+        "max_transaction_seconds": 0.018
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:37Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 2,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:43Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:48Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 3,
+        "max_transaction_seconds": 0.01
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.012
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.013
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.01
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.012
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:53Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:00:58Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:03Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T01:01:08Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:13Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 3,
+        "max_transaction_seconds": 0.05
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.065
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.005
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:19Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 3,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:24Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:29Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:34Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.031
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:39Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:44Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 2,
+        "max_transaction_seconds": 0.04
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:50Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:01:55Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:00Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 2,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.008
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:05Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:10Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:15Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:21Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 2,
+        "max_transaction_seconds": 0.015
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.018
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.025
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.024
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:26Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:31Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:36Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:41Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 2,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:46Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:51Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:02:57Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.007
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:02Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:07Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:12Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:17Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 3,
+        "max_transaction_seconds": 0.016
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:22Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 3,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:28Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:33Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:38Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:43Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:48Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:53Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:03:59Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.06
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.007
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:04Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:09Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.013
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 3,
+        "max_transaction_seconds": 0.01
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.012
+      },
+      {
+        "operation": "reports",
+        "state": "idle in transaction",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.009
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:14Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.009
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.008
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:19Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.021
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.023
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.019
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:24Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 2,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:29Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:35Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:40Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:45Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.002
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:04:50Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T01:04:55Z",
+    "postgres": []
+  },
+  {
+    "utc": "2026-10-12T01:05:00Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:05Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "Client",
+        "wait_event": "ClientRead",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:11Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.006
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:16Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:21Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:26Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.049
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.053
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.022
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:31Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.005
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:36Z",
+    "postgres": [
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.0
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:41Z",
+    "postgres": [
+      {
+        "operation": "metrics",
+        "state": "active",
+        "wait_type": "running",
+        "wait_event": "none",
+        "sessions": 1,
+        "max_transaction_seconds": 0.003
+      },
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.004
+      }
+    ]
+  },
+  {
+    "utc": "2026-10-12T01:05:47Z",
+    "postgres": [
+      {
+        "operation": "other",
+        "state": "active",
+        "wait_type": "LWLock",
+        "wait_event": "WALWrite",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      },
+      {
+        "operation": "reports",
+        "state": "active",
+        "wait_type": "IO",
+        "wait_event": "WalSync",
+        "sessions": 1,
+        "max_transaction_seconds": 0.001
+      }
+    ]
+  }
+]

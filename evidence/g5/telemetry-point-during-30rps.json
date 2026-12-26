@@ -1,0 +1,54 @@
+{
+  "up{job=\"lab-exporter\"}": [
+    {
+      "metric": {
+        "__name__": "up",
+        "instance": "exporter:8080",
+        "job": "lab-exporter"
+      },
+      "value": [
+        1791766124.873,
+        "1"
+      ]
+    }
+  ],
+  "scrape_duration_seconds{job=\"lab-exporter\"}": [
+    {
+      "metric": {
+        "__name__": "scrape_duration_seconds",
+        "instance": "exporter:8080",
+        "job": "lab-exporter"
+      },
+      "value": [
+        1791766124.877,
+        "0.053657625"
+      ]
+    }
+  ],
+  "lab_report_query_seconds": [
+    {
+      "metric": {
+        "__name__": "lab_report_query_seconds",
+        "instance": "exporter:8080",
+        "job": "lab-exporter"
+      },
+      "value": [
+        1791766124.88,
+        "0.038564920425415"
+      ]
+    }
+  ],
+  "time()-lab_report_snapshot_seconds": [
+    {
+      "metric": {
+        "instance": "exporter:8080",
+        "job": "lab-exporter"
+      },
+      "value": [
+        1791766124.884,
+        "2.076756000518799"
+      ]
+    }
+  ],
+  "ALERTS{alertname=\"TelemetryUnavailable\"}": []
+}

@@ -4,8 +4,8 @@ from experiments import cohort,percentile
 from collections import Counter
 import concurrent.futures,uuid,urllib.parse,sys
 def write(name,data):(folder/name).write_text(json.dumps(data,indent=2)+'\n')
-def promquery(base,expr,start,end):
- path='/api/v1/query_range?query='+urllib.parse.quote(expr)+'&start='+str(start)+'&end='+str(end)+'&step=15'
+def promquery(base,expr,start,end,step=15):
+ path='/api/v1/query_range?query='+urllib.parse.quote(expr)+'&start='+str(start)+'&end='+str(end)+'&step='+str(step)
  return request(base,path,auth=False)[1]['data']['result']
 def rate(base,rps,seconds):
  prefix='g2-load-'+uuid.uuid4().hex+'-';start=time.monotonic();epoch=time.time();samples=[]

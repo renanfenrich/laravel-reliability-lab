@@ -1,6 +1,8 @@
-# Lab resume state — G3 merged; G4 complete locally, READY FOR HUMAN REVIEW
+# Lab status — G5 report telemetry
 
-Current summary (2026-10-11): G3 is approved and merged (PR #3); G4 is complete locally on feat/g4-dispatch-deduplication. G4 publication/merge remains unauthorized. Resume from the latest entry and docs/g4/validation.md; older entries preserve historical states. Earlier entries preserve historical states and are superseded by the latest entry below.
+G4 merged in [PR #4](https://github.com/renanfenrich/laravel-reliability-lab/pull/4). For G5, start with the [validation record](g5/validation.md), [capacity measurements](g5/capacity.md) and the last entry below. The previous entries describe earlier states of the lab, including resource availability and publication decisions at the time.
+
+## Historical G1 handoff
 
 Goal status: G1 complete and approved; release 0.1.0 published under explicit authorization. All phases A/B/C/D are complete. No PR, merge, or AWS/cloud resource was created. Hosted CI was in progress at the publication check; its final result is not established here. The documentation follow-up was reviewed and explicitly approved by the user for push and merge. renanfenrich owns Git flow. The former separate reviewer requirement was removed by the owner; see the latest status entry.
 
@@ -232,3 +234,60 @@ Current dedicated stack, updated Compose development services, tunnel/Grafana/ho
 ## G4 publication authorized; G5 requested
 
 The owner approved G4 and requested merge and continuation. Publish the completed G4 branch and squash-merge only after its exact-head hosted CI passes. No release/tag is requested. Next define and execute G5 locally to investigate and reduce exporter SQL pressure while preserving truthful missing-telemetry and deadline measurement. Earlier local-only G4 publication restrictions are superseded by this explicit request. No G5 publication is authorized.
+
+## G4 merged; G5 defined and executing
+
+PR #4 merged 2026-10-12T00:36:49Z, squash 797a516ff5960d08db4d79367cfb9dc61bee4065, source 806cf97d171900650b9b1d183a6a9052c5593dfd. Hosted validate runs 38188507212 and 38188504146 both passed for that head; GitGuardian succeeded. No release/tag. G5 is authorized locally, plan docs/goals/G5.md, branch feat/g5-telemetry-sql-efficiency. Start with measured report-query counts/timing and exact cohort semantics. G5 checks are pending; no publication is authorized.
+
+## G5 phase A measured; phase B correction under test
+
+Baseline evidence/g5/profile-before.json: 162,643 reports, ten CLI renders, 66 SQL statements including 63 report count queries per render; duration 0.737–2.303 seconds under ordinary background collection. Replacing redundant report scans with one grouped conditional aggregate and one microsecond snapshot. First boundary fixture failed (22 tests/263 assertions) because its expectation ignored simultaneous lower-edge expiration; actual count five is correct. Retained tests-initial-failure.log and corrected the fixture. No pass is claimed until the rerun finishes.
+
+G5 corrected application suite passed 22 tests/265 assertions (evidence/g5/tests.log). New gauges expose uncached report snapshot timestamp and query duration, with two infrastructure dashboard panels; existing missing-telemetry rules/windows are unchanged. Current implementation rollout/profile/experiments remain pending.
+
+G5 fixed-microsecond comparison exposed a pre-existing cohort query boundary issue: the old Laravel builder serializes timestamps to whole seconds. Counts differed by 17 load reports at the 1h lower edge despite identical 162,643 report cardinality. New contract tests explicitly preserve microseconds. This failed equivalence check is retained; repeat with whole-second snapshot to isolate scan efficiency, and separately document the precision correction. No deployment/profile check is labeled passed prematurely.
+
+## G5 phases B/C passed; bounded comparison next
+
+Current app 2294e28 deployed with preserved stores. Whole-second snapshot comparison on the same 162,643 reports matched all 63 report-derived series: report statements 63 to one (total SQL 66 to four), ten-run render median 0.974 to 0.055 seconds. This is a local query profile, not overall capacity attribution. Microsecond-boundary difference remains explicit. make verify exited zero: 22 tests/265 assertions, 13 rule fixtures, native contract, Terraform/manifests, current idempotent smoke and healthy dashboards/logs. Preload outputs copied into evidence/g5 and prior root evidence restored. Load harness records exporter up, scrape duration/timestamp, report query/snapshot age and actual alert presence at five-second evaluation spacing; no empty alert series implies healthy telemetry by itself. Phase D pending.
+
+## G5 phase D running
+
+Comparison source 7756beb, evidence/g5/comparison-20261012T004243Z/. Ten requests/s for 180 seconds passed: 1,800 reports, zero client errors, all on time, p99 54.40 ms. Thirty requests/s step is still awaiting complete deadline observation; high-rate and ten-minute confirmation remain unexecuted. A point observation during 30 requests/s saw exporter up=1, scrape 0.054 seconds/query 0.039 seconds; it is not a continuous-collection claim. No concurrent generator, build, worker pause or database reset. Final failed-scrape contract fixture remains pending until the run finishes.
+
+G5 short steps 10/30/60 requests/s all passed, respectively 1,800/5,400/10,800 accepted/on-time, zero client errors and p99 54.40/57.32/437.07 ms. Sixty requests/s had 99.685% within 500 ms; no generator limitation. Physical/business drain passed before ten-minute 60 requests/s confirmation started at 00:54:49Z. Confirmation and full telemetry history remain pending; do not assume success or a saturation ceiling.
+
+## G5 sustained 60 requests/s failed; lower confirmation required
+
+Primary comparison exited nonzero and raw evidence is retained. Ten-minute 60 requests/s: 36,000 committed/acknowledged, zero HTTP errors, p99 463.03 ms, 99.328% within 500 ms, no generator limitation; processing only 15,579/36,000 timely (43.275%), 20,421 immutable misses and 5,662 unfinished at the deadline snapshot. Later completion must not erase misses. Exporter remained up=1 in all 278 five-second query-range evaluations across the comparison, max observed scrape timestamp gap five seconds and no active TelemetryUnavailable series. This is finite interval coverage, not monthly compliance. Separate processing saturation from telemetry continuity.
+
+Before lower confirmation: preserve failed result, validate added failed-scrape test, and drain all prior accepted records plus ready/reserved/delayed notifications. scripts/g5-confirm.py selects the next lower observed passing step (30 requests/s) for the same ten-minute generator; no resource changes or another increasing-rate sweep. Thirty requests/s sustained outcome is pending.
+
+Final verification stopped on the newly added failed-scrape fixture: facade partialMock removed DatabaseManager connection configuration, causing an error/risky test (23 tests/266 assertions). Retained verify-failed-scrape-fixture-error.log. Corrected to the native connection beforeExecuting hook, which fails only the snapshot query; rerun pending. This was a fixture problem, not an observed live exporter outage.
+
+Corrected final make verify exited zero: 23 tests/268 assertions, 13 deterministic rule fixtures, independent native runtime contract, Terraform/manifests, current eight-way idempotent smoke and nine healthy targets/66 dashboard queries with correlated worker logs. Higher 36,000-report cohort fully drained with original 20,421 misses unchanged. Root outputs copied into evidence/g5 and restored. Lower observed passing 30 requests/s confirmation is next; no result is assumed.
+
+Lower confirmation is running in evidence/g5/lower-confirmation-20261012T011052Z/, source 106edc178c87dab300ed2ac64f6f5e3e0e9c111e, started at 01:10:53Z, 30 requests/s for 600 seconds plus full deadline observation. The script required all previous cohorts terminal and notification depth zero before starting; those values remain in its in-memory result until final output. Initial progress.json does not yet include the drain fields. Wait for its result; do not launch another generator/build/test/worker experiment concurrently. Final reporting/Compose smoke remain pending.
+
+## G5 complete locally — READY FOR HUMAN REVIEW
+
+Repository /home/renanfenrich/Code/laravel-reliability-lab; branch feat/g5-telemetry-sql-efficiency. G4 approved publication/integration completed in PR #4, squash 797a516 after exact-head hosted runs 38188507212/38188504146 passed for 806cf97. No release/tag. G5 was authorized locally; all bounded phases complete, no G5 publication/merge authorization. No separate reviewer account is required for this project.
+
+One uncached report aggregate replaces 63 independent counts, with one precise microsecond snapshot and zero defaults for absent normal/load/fault populations. A measured old parameter-truncation discrepancy is documented rather than reproduced. PostgreSQL durable counters, business acceptance/fencing/queue recovery and expired/late deadline populations remain intact. Report query-duration/snapshot gauges and two dashboard panels expose collection pressure; all panel targets are now verified (66 queries). No resource/schema/dependency increase, cache, changed timeout, scheduler redesign, admission policy or tracing.
+
+Same 162,643 rows/whole-second snapshot matched all 63 report series; ten-run API CLI median render 0.974 to 0.055 seconds, SQL 66 to four/report queries 63 to one. Actual HTTP scrape histories are separate. Primary experiment source 7756beb, application source 2294e28: 10/30/60 short steps passed. Sustained 60 failed: 36,000 acknowledged/committed, zero HTTP errors, p99 463.03 ms, 99.328% <=500 ms, no generator limitation; only 43.275% timely, 20,421 misses and 5,662 unfinished at deadline. All later completed with misses unchanged. No precise capacity ceiling is established.
+
+After prior business/physical drain, lower confirmation source 106edc1 ran 30 requests/s for 600 seconds (01:10:53–01:20:53Z, deadline observation through 01:21:54Z): 18,000 completed/on-time, zero errors, HTTP p99 68.13 ms/all <=500 ms, processing p99 0.181 seconds, API 8,961/9,039; queues zero before/after. Primary 278/lower 133 five-second evaluations all exporter up=1, observed timestamp gaps <=5.003 seconds, no active TelemetryUnavailable series. These finite measured intervals do not establish every HTTP event, intervening unmeasured time or monthly compliance. G4 missing intervals remain untouched.
+
+Final make verify exited zero: 23 tests/268 assertions including failed scrape without fresh heartbeat, 13 rule fixtures, native contract/Terraform/manifests; strict schema 63/63 and server dry-run. Postload fresh idempotent Kubernetes smoke/nine targets/66 metric-log queries passed; updated Compose journey completed attempt one with preserved stores. Credential/private identity/image context checks passed. All 15 deployments/four project user units remain ready/active. No live flush/reset/restore, teardown, cloud provisioning or unrelated service changes.
+
+Evidence/g5/ retains raw versions/configuration/SHA/UTC results, profiles/EXPLAIN/series, complete evaluated scrape histories, resource/wait samples, direct queue point, failed higher run and passing lower confirmation, tests/safety and commands. Pod peak sampled working set ~1.50 GiB; PostgreSQL sampled CPU max ~1.256 cores, frequent WAL waits and growing processing queue identify remaining pressure without isolating one root cause. Initial boundary and failed-scrape fixture errors, and precision equality failure, are retained and corrected explicitly. Other commands' full wall time was not separately recorded; artifact mtime is not represented as command start. G1–G4 raw folders/root evidence are preserved.
+
+Next session read this entry, docs/goals/G5.md, docs/g5/validation.md/capacity.md and Git status. Review local commits/evidence, then obtain owner publication/integration authorization before pushing. No G5 hosted CI passed claim, release/version, actual thirty-day SLO, precise capacity ceiling or disaster-recovery proof. No implementation work remains under G5's bounded acceptance. A future goal could measure the sustained worker/SQL processing critical path; do not implement scaling/index/admission/retention changes or repeat load tests automatically.
+
+
+## G5 publication review — 2026-12-26 UTC
+
+The owner authorized a ready PR and integration after review. Development and Git flow belong to `renanfenrich`. The current review requirement for this change names `octavariumdigitalpartners`. Check the PR for approval and CI against its final revision. No release, deployment or social publication is part of this change.
+
+At `160c162` the [review checks](g5/validation.md#publication-review) passed. The original measurements remain unchanged. The higher sustained rate still fails. Test durable processing and database contention separately before changing resources or claiming a bottleneck. The review did not start a cluster or repeat the load generator.

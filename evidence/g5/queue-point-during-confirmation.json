@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-12T01:00:43Z",
+  "depth": {
+    "delayed": 0,
+    "reserved": 2,
+    "ready": 4163
+  },
+  "note": "Atomic direct Redis point observation during confirmation; not an exhaustive maximum."
+}

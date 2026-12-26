@@ -1,0 +1,83 @@
+{
+  "utc": "2026-10-12T00:58:01Z",
+  "point_observations": {
+    "up{job=\"lab-exporter\"}": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "value": [
+          1791766681.191,
+          "1"
+        ]
+      }
+    ],
+    "scrape_duration_seconds{job=\"lab-exporter\"}": [
+      {
+        "metric": {
+          "__name__": "scrape_duration_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "value": [
+          1791766681.194,
+          "0.064474706"
+        ]
+      }
+    ],
+    "lab_report_query_seconds": [
+      {
+        "metric": {
+          "__name__": "lab_report_query_seconds",
+          "instance": "exporter:8080",
+          "job": "lab-exporter"
+        },
+        "value": [
+          1791766681.196,
+          "0.048278093338013"
+        ]
+      }
+    ],
+    "lab_queue_notifications": [
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "ready"
+        },
+        "value": [
+          1791766681.198,
+          "1362"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "reserved"
+        },
+        "value": [
+          1791766681.198,
+          "2"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "lab_queue_notifications",
+          "instance": "exporter:8080",
+          "job": "lab-exporter",
+          "state": "delayed"
+        },
+        "value": [
+          1791766681.198,
+          "0"
+        ]
+      }
+    ],
+    "ALERTS{alertname=\"TelemetryUnavailable\"}": []
+  }
+}

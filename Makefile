@@ -35,3 +35,7 @@ g4-interruption:
 .PHONY: g4-preclaim
 g4-preclaim:
 	@python3 -u scripts/g4-preclaim.py
+
+.PHONY: g5-load
+g5-load:
+	@python3 -u scripts/g3-load.py comparison g5

@@ -1,0 +1,10 @@
+{
+  "snapshot": "2026-10-12T00:39:31.542650Z",
+  "before_reports": 162643,
+  "after_reports": 162643,
+  "different_lines": [
+    "lab_processing_cohort_total{traffic=\"load\",window=\"1h\"} 25110",
+    "lab_processing_cohort_total{traffic=\"load\",window=\"1h\"} 25127"
+  ],
+  "result": "Initial equality assertion failed. Old query-builder parameters truncate fractional seconds; corrected renderer follows microsecond contract. Whole-second comparison passes; original raw profiles retained."
+}

@@ -2,6 +2,20 @@
 
 A local portfolio lab for durable asynchronous reports, Kubernetes operations, observable outcomes and measured capacity. These experiments are **not production experience**. Short tests do **not** establish a rolling 30-day SLO.
 
+## What happens after HTTP 202?
+
+In the [G5 experiment](docs/g5/capacity.md), the API acknowledged every submission below. The processing deadline was 60 seconds after acceptance. Each row describes a separate load interval on the local Kubernetes lab.
+
+| Offered load | Duration | Accepted | On time | Missed deadline |
+| --- | ---: | ---: | ---: | ---: |
+| 60 requests/s | 3 min | 10,800 | 10,800 | 0 |
+| 60 requests/s | 10 min | 36,000 | 15,579 | 20,421 |
+| 30 requests/s | 10 min | 18,000 | 18,000 | 0 |
+
+The exporter stayed up at all 411 evaluated points across the sweep and lower confirmation. The longer 60 requests/s run **failed** on processing time. All reports eventually completed. The experiment does not identify an exact capacity limit or a single bottleneck.
+
+[Inspect the SQL change](docs/decisions/014-single-report-snapshot.md) or [review the evidence](docs/g5/validation.md). To check the recorded results without starting the lab, run `python3 -m unittest discover -s tests -p 'test_g5.py' -v` from the repository root.
+
 ## Clean start (Linux/amd64)
 
 Prerequisites: Docker access and Compose (observed 29.9.0/5.6.0), kind 0.30.0, Terraform 1.16.5, Python 3, curl, Git, Make; approximately 32Gi RAM and >20Gi free disk. No host PHP/Composer required. Docker pulls/builds need network. Do not install privileged system packages through this repository. `make doctor` checks tools/resources/ports and refuses incompatible pinned kind/Terraform. Existing Kubernetes contexts are never selected. Local kubectl 1.34.0 is downloaded and verified by cluster-up.
@@ -84,7 +98,7 @@ Prometheus → Alertmanager 0.34.1 → Mailpit 1.31.5 → `alerts@lab.test`. The
 
 ## Goals and G2 execution
 
-[G1](docs/goals/G1.md) is complete and published as 0.1.0. [G2](docs/goals/G2.md) completed local capacity and recovery validation and is published in [PR #2](https://github.com/renanfenrich/laravel-reliability-lab/pull/2), merged under explicit owner authorization. [G3](docs/goals/G3.md) completed overload resilience/diagnostics and was merged in [PR #3](https://github.com/renanfenrich/laravel-reliability-lab/pull/3). [G4](docs/goals/G4.md) completed dispatch deduplication/recovery locally; G4 publication requires separate owner authorization. See [current status](docs/status.md).
+[G1](docs/goals/G1.md) is complete and published as 0.1.0. [G2](docs/goals/G2.md) completed local capacity and recovery validation and is published in [PR #2](https://github.com/renanfenrich/laravel-reliability-lab/pull/2), merged under explicit owner authorization. [G3](docs/goals/G3.md) completed overload resilience/diagnostics and was merged in [PR #3](https://github.com/renanfenrich/laravel-reliability-lab/pull/3). [G4](docs/goals/G4.md) added dispatch deduplication and recovery in [PR #4](https://github.com/renanfenrich/laravel-reliability-lab/pull/4). See [current status](docs/status.md).
 
 The G2 runtime uses NGINX 1.30.5 and PHP 8.4.26 FPM. `make dev-up` exposes the Compose HTTP container on loopback port 18080. Kubernetes API/exporter pods use nonroot HTTP sidecars; the gateway Service exercises both API replicas. Port-forward `service/gateway 18081:8080` for application access. The `X-Lab-API-Pod` response header supports experiment distribution checks. Client measurements include admission/network/metric-write overhead omitted by the original middleware SLI.
 
@@ -110,4 +124,10 @@ The before/after thirty-second pause observed five waiting copies per report bef
 
 make g4-pause reproduces the bounded worker-pause contract and restores the original replicas; make g4-preclaim tests native pre-claim termination. make g4-load uses three-minute 10/30/60 requests/s steps and a ten-minute passing-rate confirmation, requiring accepted records and ready/reserved/delayed notifications to drain. make g4-interruption tests both active workers under a separate bounded cohort. Never overlap experiments. make test automatically includes isolated real-Redis transport cases using database 15/unique queue names and lab_test; it never flushes live Redis. Load/fault traffic remains outside the normal SLO population, while every measured deadline miss remains in evidence/g4/.
 
-G4 local results: [validation](docs/g4/validation.md), [capacity](docs/g4/capacity.md) and [executed incident](docs/g4/incident.md). Twenty tests/96 assertions passed; 30 requests/s for ten minutes passed with all 18,000 reports timely. The nominal 60 requests/s step failed and was generator-limited, with missing exporter telemetry; these are preserved limitations, not successful capacity or monthly SLO evidence. G4 remains local/unpublished.
+G4 local results: [validation](docs/g4/validation.md), [capacity](docs/g4/capacity.md) and [executed incident](docs/g4/incident.md). Twenty tests/96 assertions passed; 30 requests/s for ten minutes passed with all 18,000 reports timely. The nominal 60 requests/s step failed and was generator-limited, with missing exporter telemetry; these are preserved limitations, not successful capacity or monthly SLO evidence.
+
+## G5 report telemetry efficiency
+
+Report states, overdue counts and deadline cohorts use one native PostgreSQL aggregate and a microsecond snapshot. Metrics remain uncached; failed collection returns a failed scrape, and missing data stays UNKNOWN. Grafana infrastructure panels show report SQL duration, exporter scrape duration and snapshot age. Existing counter aggregation, resource limits and dependency pins remain unchanged.
+
+See [ADR 014](docs/decisions/014-single-report-snapshot.md), [G5 validation](docs/g5/validation.md), [load/telemetry measurements](docs/g5/capacity.md) and [current status](docs/status.md). make g5-load runs the bounded comparison and retains failures; a short passing stage does not establish sustained capacity or thirty-day SLO attainment.

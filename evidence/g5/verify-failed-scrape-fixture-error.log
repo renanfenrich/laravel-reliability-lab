@@ -1,0 +1,168 @@
+ Container laravel-reliability-lab-redis-1 Running 
+ Container laravel-reliability-lab-postgres-1 Running 
+ Container laravel-reliability-lab-redis-1 Waiting 
+ Container laravel-reliability-lab-postgres-1 Waiting 
+ Container laravel-reliability-lab-redis-1 Healthy 
+ Container laravel-reliability-lab-postgres-1 Healthy 
+ Container laravel-reliability-lab-api-run-5b194df49c4e Creating 
+ Container laravel-reliability-lab-api-run-5b194df49c4e Created 
+PHPUnit 12.5.12 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.26
+Configuration: /app/phpunit.xml
+
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.149870+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152223+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152428+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152571+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152657+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152738+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152815+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152895+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.152966+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.153073+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.153150+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.153231+00:00","extra":{}}
+{"message":"Trying to access array offset on null","context":{"exception":{"class":"ErrorException","message":"Trying to access array offset on null","code":0,"file":"/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-10-12T01:07:51.153318+00:00","extra":{}}
+E..{"message":"report.accepted","context":{"report_id":"4f7ca1eb-74b7-4116-9a33-817899d5d779","request_id":"20f52106-e88b-40fd-8bda-f6e8b1ccb97a","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.608915+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"20f52106-e88b-40fd-8bda-f6e8b1ccb97a","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.03256821632385254},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.617082+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"4f7ca1eb-74b7-4116-9a33-817899d5d779","request_id":"20f52106-e88b-40fd-8bda-f6e8b1ccb97a","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.692300+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"4f7ca1eb-74b7-4116-9a33-817899d5d779","request_id":"20f52106-e88b-40fd-8bda-f6e8b1ccb97a","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.703732+00:00","extra":{}}
+.{"message":"dispatch.failed","context":{"report_id":"ba9270f8-8bc3-47f1-b42f-a8d59a13c10b","exception":"Predis\\Response\\ServerException"},"level":300,"level_name":"WARNING","channel":"local","datetime":"2026-10-12T01:07:51.767530+00:00","extra":{}}
+{"message":"report.accepted","context":{"report_id":"ba9270f8-8bc3-47f1-b42f-a8d59a13c10b","request_id":"af34a0a3-c87f-402c-8926-97a08f6099a4","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.767584+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"af34a0a3-c87f-402c-8926-97a08f6099a4","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.01599287986755371},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.771009+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"ba9270f8-8bc3-47f1-b42f-a8d59a13c10b","request_id":"af34a0a3-c87f-402c-8926-97a08f6099a4","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.788938+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"ba9270f8-8bc3-47f1-b42f-a8d59a13c10b","request_id":"af34a0a3-c87f-402c-8926-97a08f6099a4","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.790146+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"c75f6918-6e95-444e-ae79-00901e644b1f","request_id":"68590ffc-06ed-4bed-bea0-b7eddd1712c7","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.850889+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"68590ffc-06ed-4bed-bea0-b7eddd1712c7","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.020180940628051758},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.856302+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"c75f6918-6e95-444e-ae79-00901e644b1f","request_id":"68590ffc-06ed-4bed-bea0-b7eddd1712c7","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.876292+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"c75f6918-6e95-444e-ae79-00901e644b1f","request_id":"68590ffc-06ed-4bed-bea0-b7eddd1712c7","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.879929+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"a2fb55a8-235c-40da-ac0f-d36ebf605870","request_id":"f9237970-84e6-4ca5-9757-737deb6b331c","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.992655+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"f9237970-84e6-4ca5-9757-737deb6b331c","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.01519322395324707},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:51.995876+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"a2fb55a8-235c-40da-ac0f-d36ebf605870","request_id":"f9237970-84e6-4ca5-9757-737deb6b331c","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.008992+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"a2fb55a8-235c-40da-ac0f-d36ebf605870","request_id":"f9237970-84e6-4ca5-9757-737deb6b331c","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.013002+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"67ef046c-9cc6-4b3c-9655-6ff0eca4fa5d","request_id":"cfa3da6f-667e-433f-bb03-bd1dd50ce196","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.137571+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"cfa3da6f-667e-433f-bb03-bd1dd50ce196","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.0172731876373291},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.142628+00:00","extra":{}}
+{"message":"notification.transport_failed","context":{"report_id":"67ef046c-9cc6-4b3c-9655-6ff0eca4fa5d","queue_attempts":2,"exception":"Illuminate\\Queue\\MaxAttemptsExceededException"},"level":300,"level_name":"WARNING","channel":"local","datetime":"2026-10-12T01:07:52.154478+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"67ef046c-9cc6-4b3c-9655-6ff0eca4fa5d","request_id":"cfa3da6f-667e-433f-bb03-bd1dd50ce196","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.177525+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"67ef046c-9cc6-4b3c-9655-6ff0eca4fa5d","request_id":"cfa3da6f-667e-433f-bb03-bd1dd50ce196","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.184164+00:00","extra":{}}
+..{"message":"http.response","context":{"request_id":"e06a1ba3-32da-4b11-ab95-2fafa4171bb8","route":"api/reports","status":401,"traffic":"normal","duration_seconds":0.0011968612670898438},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.418289+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"eff90231-cbe7-4bec-843d-8c6be7d8905f","route":"api/reports","status":422,"traffic":"normal","duration_seconds":0.0018360614776611328},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.421169+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"a8f4264d-8222-4e09-b007-f7d81f0bebbd","route":"api/reports","status":422,"traffic":"fault","duration_seconds":0.0015749931335449219},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.423781+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"81b741de-8ac4-4020-8702-53b851a04923","route":"api/reports","status":403,"traffic":"normal","duration_seconds":0.0010061264038085938},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.425798+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"5de3a060-a01f-4228-b1b1-bb94aa332798","route":"api/reports","status":403,"traffic":"normal","duration_seconds":0.0003311634063720703},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.427088+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"089f2d51-b707-4467-a425-f0840e0823af","request_id":"894274ba-15ed-45fe-86b6-b29bcca998eb","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.512110+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"894274ba-15ed-45fe-86b6-b29bcca998eb","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.01849198341369629},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.517275+00:00","extra":{}}
+{"message":"report.accepted","context":{"report_id":"089f2d51-b707-4467-a425-f0840e0823af","request_id":"119cbcec-db87-4212-9d52-0c90f1145cbf","traffic":"normal","duplicate":true},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.521606+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"119cbcec-db87-4212-9d52-0c90f1145cbf","route":"api/reports","status":200,"traffic":"normal","duration_seconds":0.006903886795043945},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.525949+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"3dde51d8-753c-4a28-bb85-5b81d1c19a18","route":"api/reports","status":409,"traffic":"normal","duration_seconds":0.002443075180053711},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.529368+00:00","extra":{}}
+.{"message":"dispatch.failed","context":{"report_id":"59843bf5-47d5-4bd3-b29b-a1cc2e610cdb","exception":"RuntimeException"},"level":300,"level_name":"WARNING","channel":"local","datetime":"2026-10-12T01:07:52.640461+00:00","extra":{}}
+{"message":"report.accepted","context":{"report_id":"59843bf5-47d5-4bd3-b29b-a1cc2e610cdb","request_id":"85fccd27-f4b1-4b9a-bfe0-3cdfb14adb9e","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.640566+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"85fccd27-f4b1-4b9a-bfe0-3cdfb14adb9e","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.014956951141357422},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.642903+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"ac187660-0cef-4544-ae97-d28fe7a8d313","request_id":"c39eda94-92e5-450a-99ee-ac4a8676c793","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.734100+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"c39eda94-92e5-450a-99ee-ac4a8676c793","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.016620159149169922},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.738738+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"185743f3-6ee6-4b47-9865-e5bf1092857b","request_id":"c17808b3-4c11-45e4-8de3-5e8e01adf7b1","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.858648+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"c17808b3-4c11-45e4-8de3-5e8e01adf7b1","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.015671968460083008},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.862420+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"185743f3-6ee6-4b47-9865-e5bf1092857b","request_id":"c17808b3-4c11-45e4-8de3-5e8e01adf7b1","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.869892+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"185743f3-6ee6-4b47-9865-e5bf1092857b","request_id":"c17808b3-4c11-45e4-8de3-5e8e01adf7b1","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.871548+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","traffic":"fault","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.975339+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","route":"api/reports","status":202,"traffic":"fault","duration_seconds":0.012331008911132812},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.980060+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.984299+00:00","extra":{}}
+{"message":"report.pending","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":1,"error":"Illuminate\\Http\\Client\\RequestException"},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.988533+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":2},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:52.997964+00:00","extra":{}}
+{"message":"report.pending","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":2,"error":"Illuminate\\Http\\Client\\RequestException"},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.001327+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":3},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.010406+00:00","extra":{}}
+{"message":"report.failed","context":{"report_id":"f4eb7808-2b1f-4401-b9b6-ac5a6176360d","request_id":"71d837de-9a25-45d6-b5f4-61a9d6b6fc77","attempt":3,"error":"Illuminate\\Http\\Client\\RequestException"},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.013933+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"af33d8f4-5701-40d6-b9b3-65a4ddbc107c","route":"api/reports/{id}","status":200,"traffic":"fault","duration_seconds":0.0031020641326904297},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.021526+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"71c5fad9-0b0c-4f42-85dd-ef9ec9fa498b","request_id":"9f2458b4-d291-42c9-b164-1403f01effcf","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.100468+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"9f2458b4-d291-42c9-b164-1403f01effcf","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.010885000228881836},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.103903+00:00","extra":{}}
+{"message":"worker.lease_expired","context":{"report_id":"71c5fad9-0b0c-4f42-85dd-ef9ec9fa498b","request_id":"9f2458b4-d291-42c9-b164-1403f01effcf","state":"pending"},"level":300,"level_name":"WARNING","channel":"local","datetime":"2026-10-12T01:07:53.108811+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"71c5fad9-0b0c-4f42-85dd-ef9ec9fa498b","request_id":"9f2458b4-d291-42c9-b164-1403f01effcf","attempt":2},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.121268+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"71c5fad9-0b0c-4f42-85dd-ef9ec9fa498b","request_id":"9f2458b4-d291-42c9-b164-1403f01effcf","attempt":2,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.125148+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"d1401636-1fa7-490b-bdf6-586570771826","request_id":"327eefff-6345-4678-8cdd-f67fe7d5182d","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.214294+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"327eefff-6345-4678-8cdd-f67fe7d5182d","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.011954784393310547},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.217276+00:00","extra":{}}
+{"message":"report.accepted","context":{"report_id":"7af30f1f-0618-43b9-9201-2e33c4e1863a","request_id":"6aa1ff23-2179-4155-90fc-c760c4740924","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.224675+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"6aa1ff23-2179-4155-90fc-c760c4740924","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.008825063705444336},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.227336+00:00","extra":{}}
+{"message":"report.accepted","context":{"report_id":"c58f51d3-2ea8-4235-a8ae-333ac0fcae0a","request_id":"080c84d8-971a-4886-b7cc-8e02c34c480c","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.234973+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"080c84d8-971a-4886-b7cc-8e02c34c480c","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.010497093200683594},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.239001+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"c58f51d3-2ea8-4235-a8ae-333ac0fcae0a","request_id":"080c84d8-971a-4886-b7cc-8e02c34c480c","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.253665+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"c58f51d3-2ea8-4235-a8ae-333ac0fcae0a","request_id":"080c84d8-971a-4886-b7cc-8e02c34c480c","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.258986+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"912ab66f-0911-427c-a276-ff96c378f954","request_id":"66f5c06f-686f-4475-853a-487cdc942cba","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.384746+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"66f5c06f-686f-4475-853a-487cdc942cba","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.010168075561523438},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.387552+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"912ab66f-0911-427c-a276-ff96c378f954","request_id":"66f5c06f-686f-4475-853a-487cdc942cba","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.390492+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"912ab66f-0911-427c-a276-ff96c378f954","request_id":"66f5c06f-686f-4475-853a-487cdc942cba","attempt":1,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.392268+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"c4274fd6-db08-4e16-8204-7e7f0fe34933","request_id":"4fa210d3-25ad-490e-9f31-e8f8faa68441","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.491162+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"4fa210d3-25ad-490e-9f31-e8f8faa68441","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.009528160095214844},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.494321+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"1a328495-5c84-47ce-af87-609c713260bf","request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.608775+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.010512113571166992},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.612319+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"1a328495-5c84-47ce-af87-609c713260bf","request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","attempt":1},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.621278+00:00","extra":{}}
+{"message":"worker.lease_expired","context":{"report_id":"1a328495-5c84-47ce-af87-609c713260bf","request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","state":"pending"},"level":300,"level_name":"WARNING","channel":"local","datetime":"2026-10-12T01:07:53.628327+00:00","extra":{}}
+{"message":"report.processing","context":{"report_id":"1a328495-5c84-47ce-af87-609c713260bf","request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","attempt":2},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.637915+00:00","extra":{}}
+{"message":"report.completed","context":{"report_id":"1a328495-5c84-47ce-af87-609c713260bf","request_id":"0e4b2223-8c99-45b5-b7f5-7ba9a3cad762","attempt":2,"error":null},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.642028+00:00","extra":{}}
+.{"message":"report.accepted","context":{"report_id":"2ba903b3-b08e-4042-8c0d-7ed8b8beb9cb","request_id":"683d600f-561d-4e0d-af8a-d574bd48ce9e","traffic":"normal","duplicate":false},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.747874+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"683d600f-561d-4e0d-af8a-d574bd48ce9e","route":"api/reports","status":202,"traffic":"normal","duration_seconds":0.01224517822265625},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.751465+00:00","extra":{}}
+.{"message":"http.response","context":{"request_id":"b4cb9800-5efa-4696-be66-00450fbf93d3","route":"api/live","status":200,"traffic":"normal","duration_seconds":0.0003669261932373047},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.853739+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"fd174981-62f6-4258-a133-9614c2c73365","route":"api/ready","status":503,"traffic":"normal","duration_seconds":0.0009071826934814453},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.857760+00:00","extra":{}}
+{"message":"http.response","context":{"request_id":"91adb2ff-a58b-4be3-8ed4-fa6939820ba5","route":"api/live","status":200,"traffic":"normal","duration_seconds":0.00020599365234375},"level":200,"level_name":"INFO","channel":"local","datetime":"2026-10-12T01:07:53.858797+00:00","extra":{}}
+..                                           23 / 23 (100%)
+
+Time: 00:03.036, Memory: 54.50 MB
+
+There was 1 error:
+
+1) Tests\Feature\MetricsTest::test_failed_report_query_returns_failed_scrape_without_a_fresh_heartbeat
+ErrorException: Trying to access array offset on null
+
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php:265
+/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:395
+/app/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:96
+/app/vendor/laravel/framework/src/Illuminate/Session/SessionManager.php:110
+/app/vendor/laravel/framework/src/Illuminate/Session/SessionManager.php:97
+/app/vendor/laravel/framework/src/Illuminate/Support/Manager.php:105
+/app/vendor/laravel/framework/src/Illuminate/Support/Manager.php:82
+/app/vendor/laravel/framework/src/Illuminate/Session/SessionServiceProvider.php:52
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:1140
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:939
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1086
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:867
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1066
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:1846
+/app/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php:121
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:1140
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:939
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1086
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:867
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1066
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:1846
+/app/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php:181
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:1140
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:939
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1086
+/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:867
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php:1066
+/app/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:138
+/app/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:850
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php:1120
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php:843
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php:731
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php:572
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php:148
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Testing/Concerns/MakesHttpRequests.php:638
+/app/vendor/laravel/framework/src/Illuminate/Foundation/Testing/Concerns/MakesHttpRequests.php:368
+/app/tests/Feature/MetricsTest.php:26
+
+--
+
+There was 1 risky test:
+
+1) Tests\Feature\MetricsTest::test_failed_report_query_returns_failed_scrape_without_a_fresh_heartbeat
+* Test code or tested code did not remove its own error handlers
+
+* Test code or tested code did not remove its own exception handlers
+
+/app/tests/Feature/MetricsTest.php:24
+
+ERRORS!
+Tests: 23, Assertions: 266, Errors: 1, Risky: 1.
+
+make: *** [Makefile:9: verify] Error 2

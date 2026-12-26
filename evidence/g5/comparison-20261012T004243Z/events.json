@@ -1,0 +1,778 @@
+[
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/api-5dcbcf5bb7-q9p24 to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:57Z",
+    "last": "2026-10-12T00:40:57Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: api",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container api",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"nginx:1.30.5-alpine\" already present on machine",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: http",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container http",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-q9p24"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/api-5dcbcf5bb7-strdg to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: api",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container api",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"nginx:1.30.5-alpine\" already present on machine",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: http",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container http",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7-strdg"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: api-5dcbcf5bb7-strdg",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: api-5dcbcf5bb7-q9p24",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-5dcbcf5bb7"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container api",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-9db5b5c4c-9jlnc"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container http",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-9db5b5c4c-9jlnc"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container api",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "api-9db5b5c4c-fsw2h"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container http",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "api-9db5b5c4c-fsw2h"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: api-9db5b5c4c-9jlnc",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api-9db5b5c4c"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: api-9db5b5c4c-fsw2h",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "api-9db5b5c4c"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set api-5dcbcf5bb7 from 0 to 1",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "api"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set api-9db5b5c4c from 2 to 1",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set api-5dcbcf5bb7 from 1 to 2",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "api"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set api-9db5b5c4c from 1 to 0",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "api"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/exporter-7654ccdb-pckm2 to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: exporter",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container exporter",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"nginx:1.30.5-alpine\" already present on machine",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: http",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container http",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "exporter-7654ccdb-pckm2"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: exporter-7654ccdb-pckm2",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "exporter-7654ccdb"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container exporter",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "exporter-db47bbd74-6c5vc"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container http",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "exporter-db47bbd74-6c5vc"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: exporter-db47bbd74-6c5vc",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "exporter-db47bbd74"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set exporter-7654ccdb from 0 to 1",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "exporter"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set exporter-db47bbd74 from 1 to 0",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "exporter"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container grafana",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana-5cddf4777f-g6xk4"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: grafana-5cddf4777f-g6xk4",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana-5cddf4777f"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/grafana-7c55f767bc-5w9pq to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"nginx:1.30.5-alpine\" already present on machine",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: data-owner",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container data-owner",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"grafana/grafana:13.2.3\" already present on machine",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: grafana",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container grafana",
+    "first": "2026-10-12T00:40:54Z",
+    "last": "2026-10-12T00:40:54Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "Unhealthy",
+    "message": "Startup probe failed: Get \"http://10.244.0.65:3000/api/health\": dial tcp 10.244.0.65:3000: connect: connection refused",
+    "first": "2026-10-12T00:40:55Z",
+    "last": "2026-10-12T00:40:55Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc-5w9pq"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: grafana-7c55f767bc-5w9pq",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana-7c55f767bc"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set grafana-5cddf4777f from 1 to 0",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set grafana-7c55f767bc from 0 to 1",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "grafana"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/scheduler-5c887fb6f-8zdzd to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: scheduler",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container scheduler",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f-8zdzd"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: scheduler-5c887fb6f-8zdzd",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "scheduler-5c887fb6f"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container scheduler",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "scheduler-659c7b8689-gnflg"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: scheduler-659c7b8689-gnflg",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "scheduler-659c7b8689"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set scheduler-5c887fb6f from 0 to 1",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "scheduler"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set scheduler-659c7b8689 from 1 to 0",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "scheduler"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/worker-5857f46b7c-8ffns to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:57Z",
+    "last": "2026-10-12T00:40:57Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: worker",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container worker",
+    "first": "2026-10-12T00:40:58Z",
+    "last": "2026-10-12T00:40:58Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-8ffns"
+  },
+  {
+    "reason": "Scheduled",
+    "message": "Successfully assigned lab/worker-5857f46b7c-tb2vz to laravel-reliability-lab-control-plane",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: storage-init",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container storage-init",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Pulled",
+    "message": "Container image \"laravel-reliability-app:g2\" already present on machine",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Created",
+    "message": "Created container: worker",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "Started",
+    "message": "Started container worker",
+    "first": "2026-10-12T00:40:53Z",
+    "last": "2026-10-12T00:40:53Z",
+    "count": 1,
+    "object": "worker-5857f46b7c-tb2vz"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: worker-5857f46b7c-tb2vz",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "worker-5857f46b7c"
+  },
+  {
+    "reason": "SuccessfulCreate",
+    "message": "Created pod: worker-5857f46b7c-8ffns",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-5857f46b7c"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container worker",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-6c64d49769-flb5l"
+  },
+  {
+    "reason": "Killing",
+    "message": "Stopping container worker",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "worker-6c64d49769-p2qln"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: worker-6c64d49769-flb5l",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker-6c64d49769"
+  },
+  {
+    "reason": "SuccessfulDelete",
+    "message": "Deleted pod: worker-6c64d49769-p2qln",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "worker-6c64d49769"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set worker-5857f46b7c from 0 to 1",
+    "first": "2026-10-12T00:40:52Z",
+    "last": "2026-10-12T00:40:52Z",
+    "count": 1,
+    "object": "worker"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set worker-6c64d49769 from 2 to 1",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled up replica set worker-5857f46b7c from 1 to 2",
+    "first": "2026-10-12T00:40:56Z",
+    "last": "2026-10-12T00:40:56Z",
+    "count": 1,
+    "object": "worker"
+  },
+  {
+    "reason": "ScalingReplicaSet",
+    "message": "Scaled down replica set worker-6c64d49769 from 1 to 0",
+    "first": "2026-10-12T00:41:00Z",
+    "last": "2026-10-12T00:41:00Z",
+    "count": 1,
+    "object": "worker"
+  }
+]
