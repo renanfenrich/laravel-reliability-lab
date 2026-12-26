@@ -3,6 +3,7 @@
 from labclient import *
 import importlib.util,threading,sys
 from experiments import sql,cohort
+from g5_checks import check_telemetry, wait_for_drain
 spec=importlib.util.spec_from_file_location('g2load',ROOT/'scripts/g2-load.py')
 g2=importlib.util.module_from_spec(spec);spec.loader.exec_module(g2)
 WAIT_SQL="""SELECT coalesce(json_agg(t),'[]') FROM (
@@ -21,8 +22,8 @@ def notification_depth():
  return json.loads(kube('exec','deployment/redis','--','sh','-c',command))
 def telemetry_summary(history,begin,finish):
  up=history['exporter_up']; timestamps=history['exporter_scrape_timestamp']
- values=[(t,float(v)) for series in up for t,v in series['values'] if begin<=t<=finish]
- stamps=[(t,float(v)) for series in timestamps for t,v in series['values'] if begin<=t<=finish]
+ values=[(t,float(v)) for series in up for t,v in series['values'] if round(begin*1000)<=round(t*1000)<=round(finish*1000)]
+ stamps=[(t,float(v)) for series in timestamps for t,v in series['values'] if round(begin*1000)<=round(t*1000)<=round(finish*1000)]
  unique=sorted(set(v for t,v in stamps)); expected=int((finish-begin)//5)+1
  return {'start_epoch':begin,'end_epoch':finish,'expected_evaluation_points_approximately':expected,'observed_evaluation_points':len(values),
          'down_evaluation_points':sum(v==0 for t,v in values),'max_observed_scrape_age_seconds':max((t-v for t,v in stamps),default=None),
@@ -80,11 +81,20 @@ def main(mode,goal='g3'):
     result['telemetry_summary']={'all':telemetry_summary(result['resource_history'],start,end),'steps':[telemetry_summary(result['resource_history'],s['start_epoch'],s['end_epoch']) for s in result['steps']]}
     if 'confirmation' in result:result['telemetry_summary']['confirmation']=telemetry_summary(result['resource_history'],result['confirmation']['start_epoch'],result['confirmation']['end_epoch'])
    result['missing_resource_history']=[name for name,values in result['resource_history'].items() if not values]
+   if goal=='g5':result['validation_passed']=False
    result['pods_after']=pods();result['end']=utc();write('result.json',result)
+   if goal=='g5':
+    check_telemetry(result['resource_history'],start,end)
+    if result.get('confirmation_passed'):
+     result['final_cohorts'],result['notification_depth_after']=wait_for_drain([c],cohort,notification_depth)
    if goal in ['g4','g5']:
     required_missing=[name for name in result['missing_resource_history'] if name!='telemetry_alert']
-    assert not required_missing,'Missing diagnostics; retain failure'
-   if mode=='comparison':assert result['confirmation_passed'],'Confirmation failed; retained evidence'
+    if required_missing:raise AssertionError('Missing diagnostics; retain failure')
+   if mode=='comparison' and not result['confirmation_passed']:
+    raise AssertionError('Confirmation failed; retained evidence')
+   if goal=='g5':
+    result['validation_passed']=True
+    result['end']=utc();write('result.json',result)
  finally:
   stop.set();thread.join(timeout=10)
   events=json.loads(kube('get','events','-o','json'))

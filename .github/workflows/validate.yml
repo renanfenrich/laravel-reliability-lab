@@ -10,6 +10,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Replay G5 measurements and test confirmation checks
+        run: python3 -m unittest discover -s tests -p 'test_g5.py' -v
       - name: Build pinned application and simulator images
         run: make build
       - name: Restricted HTTP runtime configuration

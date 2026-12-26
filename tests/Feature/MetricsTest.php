@@ -74,7 +74,11 @@ class MetricsTest extends TestCase {
             $this->travel(1)->microseconds();
             // At +1us one future deadline enters and the +1us lower-edge row leaves.
             $due=$this->values();
-            foreach(['normal','load','fault'] as $traffic) $this->assertSame(5.0,$due['lab_processing_cohort_total{traffic="'.$traffic.'",window="5m"}']);
+            foreach(['normal','load','fault'] as $traffic) {
+                $this->assertSame(5.0,$due['lab_processing_cohort_total{traffic="'.$traffic.'",window="5m"}']);
+                $this->assertSame(1.0,$due['lab_processing_cohort_met{traffic="'.$traffic.'",window="5m"}']);
+                $this->assertSame(1.0,$due['lab_overdue_reports{traffic="'.$traffic.'"}']);
+            }
         } finally { $this->travelBack(); }
     }
 }
